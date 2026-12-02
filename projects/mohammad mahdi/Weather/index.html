@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AETHER Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="theme-sunny">
+
+    <div class="weather-container">
+
+        <header class="header">
+
+            <div class="brand">
+                <div class="brand-icon">☀</div>
+
+                <div>
+                    <h1>AETHER</h1>
+                    <span>WEATHER FORECAST</span>
+                </div>
+            </div>
+
+            <div class="header-info">
+                <span class="live-dot"></span>
+                <span>LIVE WEATHER</span>
+            </div>
+
+        </header>
+
+        <section class="search-section">
+
+            <form id="form" class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input type="text" id="city" placeholder="نام شهر مورد نظر را وارد کنید...">
+
+                <button type="submit" id="searchBtn">
+                    جستجو
+                </button>
+
+            </form>
+
+        </section>
+
+        <main>
+
+            <section class="main-weather glass-card">
+
+                <div class="weather-top">
+
+                    <div class="location-info">
+
+                        <span class="location-label">
+                            LOCATION
+                        </span>
+
+                        <h2 id="cityName">
+                            Tehran, Iran
+                        </h2>
+
+                        <p id="coordinates">
+                            Lat: 35.6892 | Long: 51.3890
+                        </p>
+
+                    </div>
+
+                    <div class="weather-status">
+                        <span class="status-dot"></span>
+                        <span id="weatherStatus">آفتابی</span>
+                    </div>
+
+                </div>
+
+
+                <div class="current-weather">
+
+                    <div class="temperature-area">
+
+                        <div class="weather-icon" id="weatherIcon">
+                            ☀️
+                        </div>
+
+                        <div class="temperature">
+                            <span id="temperature">24</span>
+                            <span class="degree">°C</span>
+                        </div>
+
+                        <p id="weatherDescription">
+                            آسمان صاف و آفتابی
+                        </p>
+
+                    </div>
+
+
+                    <div class="weather-details">
+
+                        <div class="detail-item">
+                            <span class="detail-icon">🌡️</span>
+                            <div>
+                                <span>دمای احساسی</span>
+                                <strong id="feelsLike">26°C</strong>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">💧</span>
+                            <div>
+                                <span>رطوبت هوا</span>
+                                <strong id="humidity">42%</strong>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">💨</span>
+                            <div>
+                                <span>سرعت باد</span>
+                                <strong id="windSpeed">12 km/h</strong>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">☁️</span>
+                            <div>
+                                <span>پوشش ابر</span>
+                                <strong id="cloudCover">10%</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="weather-footer">
+
+                    <span>آخرین وضعیت آب‌وهوا</span>
+
+                    <span id="lastUpdate">
+                        در انتظار اتصال به API
+                    </span>
+
+                </div>
+
+            </section>
+
+            <section class="section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-subtitle">
+                            WEATHER ANALYSIS
+                        </span>
+
+                        <h2>وضعیت جوی</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="analysis-grid">
+
+                    <div class="analysis-card glass-card">
+
+                        <div class="analysis-header">
+                            <span>🌧️</span>
+                            <span>احتمال بارندگی</span>
+                        </div>
+
+                        <strong id="rainChance">5%</strong>
+
+                        <div class="progress">
+
+                            <div class="progress-fill rain-fill" id="rainFill" style="width: 5%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="analysis-card glass-card">
+
+                        <div class="analysis-header">
+                            <span>💨</span>
+                            <span>شدت وزش باد</span>
+                        </div>
+
+                        <strong id="windChance">12 km/h</strong>
+
+                        <div class="progress">
+
+                            <div class="progress-fill wind-fill" style="width: 25%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="analysis-card glass-card">
+
+                        <div class="analysis-header">
+                            <span>☁️</span>
+                            <span>میزان ابرناکی</span>
+                        </div>
+
+                        <strong id="cloudChance">10%</strong>
+
+                        <div class="progress">
+
+                            <div class="progress-fill cloud-fill" id="cloudFill" style="width: 10%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-subtitle">
+                            UPCOMING DAYS
+                        </span>
+
+                        <h2>پیش‌بینی روزهای آینده</h2>
+                    </div>
+
+                    <span class="forecast-badge">
+                        7 DAYS
+                    </span>
+
+                </div>
+
+
+                <div class="forecast-grid" id="forecastGrid">
+
+                </div>
+
+            </section>
+
+            <footer class="footer">
+
+                <div class="footer-brand">
+                    AETHER WEATHER
+                </div>
+
+                <p>
+                    Weather intelligence, beautifully presented.
+                </p>
+                <span>
+                    Powered by Open-Meteo API
+                </span>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="java/java.js"></script>
+
+</body>
+
+</html>
