@@ -4,7 +4,6 @@ const cityInput = document.getElementById('city');
 const form = document.getElementById('form');
 const searchBtn = document.getElementById('searchBtn');
 
-
 // جست‌وجوی شهر
 
 form.addEventListener('submit', async e => {
@@ -31,6 +30,8 @@ form.addEventListener('submit', async e => {
         }
 
         await getWeatherInfoFromApi(latlng);
+
+        localStorage.setItem('lastCity', latlng[2]);
 
     } catch (error) {
 
@@ -146,8 +147,6 @@ const getWeatherInfoFromApi = async latlng => {
     document.getElementById('windChance').textContent =
         current.wind_speed_10m + ' km/h';
 
-    // مقیاس نوار باد: 100 کیلومتر بر ساعت
-
     document.querySelector('.wind-fill').style.width =
         Math.min(current.wind_speed_10m, 100) + '%';
 
@@ -159,6 +158,7 @@ const getWeatherInfoFromApi = async latlng => {
 
     document.getElementById('cloudFill').style.width =
         current.cloud_cover + '%';
+
 
     // تشخیص وضعیت آب‌وهوا
 
@@ -204,9 +204,6 @@ const getWeatherInfoFromApi = async latlng => {
             dayName = 'فردا';
 
         } else {
-
-            // استفاده از ساعت 12 برای جلوگیری از
-            // جابه‌جایی روز به دلیل اختلاف ساعت
 
             dayName = new Date(forecast.time[i] + 'T12:00:00')
                 .toLocaleDateString('fa-IR', {
@@ -258,6 +255,7 @@ const getWeatherInfoFromApi = async latlng => {
 
     document.getElementById('forecastGrid').innerHTML =
         forecastHTML;
+
 
     // زمان آخرین به‌روزرسانی
 
@@ -352,3 +350,40 @@ const getWeatherDescription = code => {
     };
 
 };
+
+// بارگذاری آخرین شهر ذخیره‌شده
+
+window.addEventListener('DOMContentLoaded', async () => {
+
+    const lastCity = localStorage.getItem('lastCity');
+
+    if (lastCity) {
+
+        cityInput.value = lastCity;
+
+        searchBtn.disabled = true;
+        searchBtn.textContent = 'در حال بارگذاری...';
+
+        try {
+
+            const latlng = await getLatLng(lastCity);
+
+            if (latlng !== null) {
+                await getWeatherInfoFromApi(latlng);
+            }
+
+        } catch (error) {
+
+            console.error(error);
+
+        } finally {
+
+            searchBtn.disabled = false;
+            searchBtn.textContent = 'جستجو';
+
+        }
+
+    }
+
+});
+
