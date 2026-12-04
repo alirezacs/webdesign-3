@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    border-bottom: 1px solid #cfcfcf;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 20px;
+}
+header ul li{
+    padding: 10px 0;
+    position: relative;
+}
+header ul li::after{
+    content: "";
+    width: 100%;
+    height: 0;
+    background-color: red;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s;
+}
+header ul li:hover:after{
+    height: 3px;
+}
