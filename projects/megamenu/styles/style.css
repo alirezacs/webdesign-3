@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    border-bottom: 1px solid #cfcfcf;
+}
+header > ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 20px;
+}
+header > ul > li{
+    padding: 10px 0;
+    position: relative;
+}
+header ul li .dropdown{
+    width: 50vw;
+    height: 200px;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    display: none;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+}
+header ul li:hover .dropdown{
+    display: flex;
+}
+header ul li ul{
+    list-style: none;
+}
+header ul li ul li{
+    padding: 5px 0;
+}
+header ul li ul li:hover .sub-dropdown{
+    display: block;
+}
+.sub-dropdown{
+    width: 100px;
+    height: 100%;
+    background-color: red;
+    display: none;
+}
