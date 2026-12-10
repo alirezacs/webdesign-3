@@ -1,0 +1,43 @@
+{
+    "music": [
+        {
+            "pic": "img/eilish no_ 2.jfif",
+            "album": "Billie Eilish",
+            "artist": "Artist Billie Eilish"
+        },
+        {
+            "pic": "img/Tv girl.jfif",
+            "album": "Tv girl",
+            "artist": "Artists Brad Petering, Jason Wyman, Wyatt Harmon."
+        },
+        {
+            "pic": "img/lana del rey.jfif",
+            "album": "Lana Del Rey",
+            "artist": "Artist Lana Del Rey"
+        }
+    ],
+
+    "favoriteSongs": [
+        {
+            "albumCover":"img/Bîłłîẽ ẽîłìşħ🤍.jfif",
+            "nameSong":"Wildflower",
+            "artist":"Billie Eilish",
+            "duration": "4:12",
+            "heart": "♥"
+        },
+        {
+            "albumCover":"img/tv girl lovers.jfif",
+            "nameSong":"Lovers Rock",
+            "artist":"TV Girl",
+            "duration": "3:33",
+            "heart": "♥"
+        },
+        {
+            "albumCover":"img/Flipside - Lana Del Rey.jfif",
+            "nameSong":"West Coast",
+            "artist":"Lana Del Rey",
+            "duration": "4:16",
+            "heart": "♥"
+        }
+    ]
+}

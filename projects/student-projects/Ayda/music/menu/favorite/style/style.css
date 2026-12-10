@@ -1,0 +1,345 @@
+
+/* ==========================
+   NOCTURNE - FAVORITES PAGE
+   COMPLETELY INDEPENDENT CSS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090D;
+    color: #FFFFFF;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* CONTAINER */
+
+.favorites-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #101017;
+    padding: 35px 25px;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+.logo span {
+    color: #A78BFA;
+}
+
+.menu-title {
+    color: #77778B;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 25px 0 15px;
+}
+
+.sidebar nav a {
+    display: block;
+    text-decoration: none;
+    color: #A5A5B5;
+    padding: 13px 15px;
+    margin-bottom: 7px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background: #242033;
+    color: #C4B5FD;
+}
+
+.sidebar nav a.active {
+    background: #302342;
+    color: #C4B5FD;
+    border-left: 3px solid #A78BFA;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px 45px;
+}
+
+/* HEADER */
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #A78BFA;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.top-header h1 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.top-header h1 span {
+    color: #C084FC;
+}
+
+.top-header p {
+    color: #888899;
+    font-size: 14px;
+}
+
+.user-profile {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #A78BFA;
+    color: #09090D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* BANNER */
+
+.favorite-banner {
+    min-height: 270px;
+    padding: 45px;
+    border-radius: 20px;
+    background: linear-gradient(
+        120deg,
+        #59376A,
+        #302044,
+        #15121F
+    );
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner-content span {
+    color: #D8B4FE;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.banner-content h2 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.banner-content p {
+    color: #D0C2DC;
+    font-size: 14px;
+}
+
+.big-heart {
+    font-size: 130px;
+    color: #D8B4FE;
+    opacity: 0.8;
+}
+
+/* SECTIONS */
+
+.section {
+    margin-top: 45px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-header h2 {
+    font-size: 23px;
+}
+
+.section-header span {
+    color: #77778B;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* SONG LIST */
+
+.song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.song {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 13px 18px;
+    background: #14141D;
+    border: 1px solid #292936;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.song:hover {
+    background: #211D2D;
+    border-color: #A78BFA;
+    transform: translateX(5px);
+}
+
+.song img {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.song-details {
+    flex: 1;
+}
+
+.song-details h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.song-details p {
+    font-size: 13px;
+    color: #888899;
+}
+
+.duration {
+    color: #888899;
+    font-size: 13px;
+}
+
+.heart {
+    color: #C084FC;
+    font-size: 20px;
+    padding: 0 10px;
+}
+
+/* ARTIST CARDS */
+
+.artist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.artist-card {
+    background: #14141D;
+    border: 1px solid #292936;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-6px);
+    border-color: #A78BFA;
+    background: #211D2D;
+}
+
+.artist-image {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #A78BFA,
+        #59376A
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.artist-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.artist-card p {
+    color: #888899;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+
+    .artist-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .favorites-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .favorite-banner {
+        padding: 25px;
+    }
+
+    .banner-content h2 {
+        font-size: 34px;
+    }
+
+    .big-heart {
+        font-size: 65px;
+    }
+
+    .artist-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

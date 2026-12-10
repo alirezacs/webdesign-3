@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090D;
+    color: #FFFFFF;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #101017;
+    padding: 35px 25px;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 55px;
+}
+
+.logo span {
+    color: #A78BFA;
+}
+
+.nav-title {
+    color: #77778B;
+    font-size: 11px;
+    margin: 30px 0 15px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    display: block;
+    color: #A5A5B5;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 7px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #242033;
+    color: #C4B5FD;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px 45px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.topbar input {
+    width: 350px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid #292936;
+    background: #14141D;
+    color: white;
+    outline: none;
+}
+
+.profile {
+    width: 42px;
+    height: 42px;
+    background: #A78BFA;
+    color: #09090D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.hero {
+    padding: 55px;
+    border-radius: 20px;
+    background: linear-gradient(
+        120deg,
+        #302044,
+        #171323,
+        #11111A
+    );
+    min-height: 280px;
+}
+
+.hero p {
+    color: #B8A4E8;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: #A78BFA;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.music-section {
+    margin-top: 45px;
+}
+
+.music-section h2 {
+    margin-bottom: 25px;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.music-card {
+    background: #14141D;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.music-card:hover {
+    transform: translateY(-7px);
+    background: #211D2D;
+}
+
+.music-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.music-card p {
+    color: #888899;
+    margin-top: 5px;
+}
