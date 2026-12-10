@@ -101,7 +101,7 @@
 // }
 
 /* Map Function */
-let users = ["Alireza", "Mohammad", "Mobina", "Amirali", "Ayda", "Zeynab", "Farbod", "Abolfazl", "Yalda"];
+// let users = ["Alireza", "Mohammad", "Mobina", "Amirali", "Ayda", "Zeynab", "Farbod", "Abolfazl", "Yalda"];
 
 // users.map(function (user){
 //     console.log(user);

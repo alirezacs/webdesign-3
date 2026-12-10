@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Movie</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <div class="movie-container">
+
+        <h1>Create New Movie</h1>
+        <p class="subtitle">Add a new movie to your collection.</p>
+
+        <form id="movieForm">
+
+            <div class="form-group">
+                <label for="title">Movie Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    name="title"
+                    placeholder="Enter movie title..."
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="description">Short Description</label>
+                <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Write a short description about the movie..."
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="poster">Poster URL</label>
+                <input
+                    type="text"
+                    id="poster"
+                    name="poster"
+                    placeholder="Enter Poster URL..."
+                    required
+                >
+            </div>
+
+            <button type="submit" class="create-btn">
+                + Create Movie
+            </button>
+
+        </form>
+
+        <a href="../admin/index.html" class="back-link">← Back to Movies</a>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js" integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

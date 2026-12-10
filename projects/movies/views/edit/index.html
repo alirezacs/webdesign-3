@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Movie</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="admin-header">
+    <h1>Movie<span>Hub</span> Admin</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<main class="edit-container">
+
+    <div class="edit-header">
+        <div>
+            <h2>Edit Movie</h2>
+            <p>Update movie information</p>
+        </div>
+
+        <a href="../admin/index.html" class="back-link">← Back to Dashboard</a>
+    </div>
+
+    <form id="editMovieForm" class="edit-form">
+
+        <div class="form-group">
+            <label for="title">Movie Title</label>
+            <input type="text" id="title" required>
+        </div>
+
+        <div class="form-group">
+            <label for="poster">Poster URL</label>
+            <input type="url" id="poster" required>
+        </div>
+
+        <div class="poster-preview">
+            <p>Poster Preview</p>
+            <img id="posterPreview" src="" alt="Movie poster">
+        </div>
+
+        <div class="form-group">
+            <label for="description">Short Description</label>
+            <textarea id="description" required></textarea>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit">Save Changes</button>
+            <a href="admin.html" class="cancel-link">Cancel</a>
+        </div>
+
+        <p id="message"></p>
+
+    </form>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js" integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="./js/script.js"></script>
+
+</body>
+</html>

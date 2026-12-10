@@ -1,0 +1,55 @@
+{
+  "movie": [
+    {
+      "title": "Interstaller",
+      "shortDescription": "Interstaller is Good",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKcpIo1SMcW1YRP244HN46ry2NpEMtAWgStaf3GYYGLA&s=10",
+      "id": "x_cNvpLhgtE"
+    },
+    {
+      "title": "The Day of the Jackal",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAtRKlU6rUZIsnMVV2CBI8vBabmQjbaxXncpTQUJDd4g&s=10",
+      "shortDescription": "The Day of the Jackal",
+      "id": "TPkGiJEUjSM"
+    },
+    {
+      "title": "Dark",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9-I2Z93RLbKmjW7OWL78jakkQPVSbt8aGKnRva-zxA&s=10",
+      "shortDescription": "Dark is Awesome",
+      "id": "ebnidHEUBhI"
+    },
+    {
+      "title": "Supernatural",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpyuYcih7ihw_31vOUu_l1c2rwjRm_4pQktg9GwFSeNw&s=10",
+      "shortDescription": "Supernatural\n",
+      "id": "gKJg5Gi91Rs"
+    }
+  ],
+  "user": [
+    {
+      "fullName": "Alireza",
+      "email": "alireza@gmail.com",
+      "password": "123456789",
+      "id": "nCCwqtbocJc"
+    },
+    {
+      "fullName": "Mamad",
+      "email": "mamad@gmail.com",
+      "password": "mamad123",
+      "id": "ex9mKKwxdA4"
+    },
+    {
+      "fullName": "jafar",
+      "email": "jafar@gmail.com",
+      "password": "1234568796",
+      "id": "rEAd6Khzngk"
+    },
+    {
+      "fullName": "TEST",
+      "email": "test@gmail.com",
+      "password": "123456789",
+      "id": "-wU-p-pcm9Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
