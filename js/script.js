@@ -256,3 +256,38 @@
 // }
 
 
+/* Review Loops */
+// for(let i = 0; i <= 100; i++){
+//     console.log(i);
+// }
+
+// let users = ['Alireza', 'Mohammad', 'Mobina', 'Zeynab', 'farbod']
+// users.forEach(user => {
+//     console.log(user);
+    
+// })
+
+/* Casting */
+// let fullName = "Alireza";
+// if(isNaN(parseInt(fullName))){
+//     console.log("It's not Possible");
+// }
+
+const month = 1;
+switch(month){
+    case 1:
+        console.log("Farvardin");
+        break;
+    case 2:
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        console.log("Ordibehesth");
+        break;
+        
+}
