@@ -1,8 +1,5 @@
 
-/* ==========================
-   NOCTURNE - FAVORITES PAGE
-   COMPLETELY INDEPENDENT CSS
-========================== */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 * {
     margin: 0;
@@ -12,11 +9,9 @@
 
 body {
     background: #09090D;
-    color: #FFFFFF;
+    color: #F5F3FA;
     font-family: 'Space Grotesk', sans-serif;
 }
-
-/* CONTAINER */
 
 .favorites-container {
     display: flex;
@@ -25,92 +20,66 @@ body {
 
 /* SIDEBAR */
 
-.sidebar {
+.favorites-sidebar {
     width: 250px;
     min-height: 100vh;
     background: #101017;
     padding: 35px 25px;
-    flex-shrink: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
 }
 
-.logo {
+.favorites-logo {
     font-size: 25px;
     letter-spacing: 2px;
-    margin-bottom: 50px;
+    margin-bottom: 55px;
 }
 
-.logo span {
+.favorites-logo span {
     color: #A78BFA;
 }
 
-.menu-title {
-    color: #77778B;
+.favorites-menu-title {
+    color: #686777;
     font-size: 11px;
     letter-spacing: 2px;
-    margin: 25px 0 15px;
+    margin: 30px 0 15px;
 }
 
-.sidebar nav a {
-    display: block;
+.favorites-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.favorites-nav a {
     text-decoration: none;
-    color: #A5A5B5;
-    padding: 13px 15px;
-    margin-bottom: 7px;
+    color: #92909F;
+    padding: 13px;
     border-radius: 9px;
     transition: 0.3s;
 }
 
-.sidebar nav a:hover {
-    background: #242033;
+.favorites-nav a:hover,
+.favorites-nav a.active {
     color: #C4B5FD;
+    background: #211B31;
 }
 
-.sidebar nav a.active {
-    background: #302342;
-    color: #C4B5FD;
-    border-left: 3px solid #A78BFA;
-}
-
-/* MAIN CONTENT */
-
-.main-content {
-    flex: 1;
-    min-width: 0;
-    padding: 40px 45px;
-}
-
-/* HEADER */
-
-.top-header {
+.favorites-profile {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    margin-bottom: 35px;
+    gap: 12px;
 }
 
-.eyebrow {
-    color: #A78BFA;
-    font-size: 11px;
-    letter-spacing: 3px;
-}
-
-.top-header h1 {
-    font-size: 34px;
-    margin: 12px 0;
-}
-
-.top-header h1 span {
-    color: #C084FC;
-}
-
-.top-header p {
-    color: #888899;
-    font-size: 14px;
-}
-
-.user-profile {
-    width: 43px;
-    height: 43px;
+.favorites-avatar,
+.favorites-user {
+    width: 42px;
+    height: 42px;
     border-radius: 50%;
     background: #A78BFA;
     color: #09090D;
@@ -120,226 +89,243 @@ body {
     font-weight: bold;
 }
 
-/* BANNER */
-
-.favorite-banner {
-    min-height: 270px;
-    padding: 45px;
-    border-radius: 20px;
-    background: linear-gradient(
-        120deg,
-        #59376A,
-        #302044,
-        #15121F
-    );
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.favorites-profile h4 {
+    font-size: 13px;
 }
 
-.banner-content span {
-    color: #D8B4FE;
+.favorites-profile p {
+    color: #777586;
     font-size: 11px;
-    letter-spacing: 3px;
+    margin-top: 4px;
 }
 
-.banner-content h2 {
-    font-size: 48px;
-    line-height: 1.15;
-    margin: 20px 0;
+/* MAIN */
+
+.favorites-main {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 40px 50px;
 }
 
-.banner-content p {
-    color: #D0C2DC;
-    font-size: 14px;
-}
-
-.big-heart {
-    font-size: 130px;
-    color: #D8B4FE;
-    opacity: 0.8;
-}
-
-/* SECTIONS */
-
-.section {
-    margin-top: 45px;
-}
-
-.section-header {
+.favorites-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 22px;
+    margin-bottom: 45px;
 }
 
-.section-header h2 {
-    font-size: 23px;
-}
-
-.section-header span {
-    color: #77778B;
+.favorites-subtitle {
+    color: #A78BFA;
     font-size: 11px;
     letter-spacing: 2px;
+    margin-bottom: 12px;
 }
 
-/* SONG LIST */
-
-.song-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+.favorites-header h2 {
+    font-size: 35px;
 }
 
-.song {
+.favorites-description {
+    color: #858393;
+    margin-top: 8px;
+}
+
+.favorites-user {
+    width: 45px;
+    height: 45px;
+}
+
+/* SECTION */
+
+.favorites-section {
+    margin-bottom: 50px;
+}
+
+.favorites-section-header {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 18px;
-    padding: 13px 18px;
-    background: #14141D;
-    border: 1px solid #292936;
-    border-radius: 13px;
-    transition: 0.3s;
+    margin-bottom: 23px;
 }
 
-.song:hover {
-    background: #211D2D;
-    border-color: #A78BFA;
-    transform: translateX(5px);
+.favorites-section-header h2 {
+    font-size: 22px;
 }
 
-.song img {
-    width: 58px;
-    height: 58px;
-    object-fit: cover;
-    border-radius: 9px;
+.favorites-section-header span {
+    color: #A78BFA;
+    font-size: 12px;
 }
 
-.song-details {
-    flex: 1;
-}
-
-.song-details h3 {
-    font-size: 15px;
-    margin-bottom: 6px;
-}
-
-.song-details p {
-    font-size: 13px;
-    color: #888899;
-}
-
-.duration {
-    color: #888899;
-    font-size: 13px;
-}
-
-.heart {
-    color: #C084FC;
-    font-size: 20px;
-    padding: 0 10px;
-}
-
-/* ARTIST CARDS */
+/* ARTISTS */
 
 .artist-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
 
 .artist-card {
-    background: #14141D;
-    border: 1px solid #292936;
-    border-radius: 15px;
-    padding: 25px;
+    background: #12121B;
+    padding: 15px;
+    border-radius: 14px;
     text-align: center;
     transition: 0.3s;
 }
 
 .artist-card:hover {
-    transform: translateY(-6px);
-    border-color: #A78BFA;
-    background: #211D2D;
+    background: #1D1A29;
+    transform: translateY(-5px);
 }
 
-.artist-image {
-    width: 80px;
-    height: 80px;
-    margin: 0 auto 18px;
+.artist-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 50%;
-    background: linear-gradient(
-        135deg,
-        #A78BFA,
-        #59376A
-    );
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 30px;
-    font-weight: bold;
+    margin-bottom: 15px;
 }
 
 .artist-card h3 {
-    font-size: 16px;
-    margin-bottom: 8px;
+    font-size: 14px;
+    margin-bottom: 7px;
 }
 
 .artist-card p {
-    color: #888899;
-    font-size: 13px;
+    color: #858393;
+    font-size: 12px;
+}
+
+/* ALBUMS */
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.album-card {
+    background: #12121B;
+    padding: 13px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.album-card:hover {
+    background: #1D1A29;
+    transform: translateY(-5px);
+}
+
+.album-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 13px;
+}
+
+.album-card h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.album-card p {
+    color: #858393;
+    font-size: 12px;
+}
+
+.album-year {
+    display: inline-block;
+    color: #A78BFA;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* SONGS */
+
+.favorite-song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.favorite-song {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: #12121B;
+    padding: 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.favorite-song:hover {
+    background: #1D1A29;
+}
+
+.favorite-song img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.song-info {
+    flex: 1;
+}
+
+.song-info h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.song-info p {
+    color: #858393;
+    font-size: 12px;
+}
+
+.favorite-song > span {
+    color: #858393;
+    font-size: 12px;
+}
+
+.favorite-song .heart {
+    color: #A78BFA;
+    font-size: 19px;
+    margin: 0 15px;
 }
 
 /* RESPONSIVE */
 
-@media (max-width: 850px) {
-
-    .sidebar {
-        width: 210px;
+@media (max-width: 1000px) {
+    .favorites-main {
+        padding: 30px;
     }
 
-    .main-content {
-        padding: 25px;
-    }
-
-    .artist-grid {
+    .artist-grid,
+    .album-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
-@media (max-width: 600px) {
-
-    .favorites-container {
-        flex-direction: column;
+@media (max-width: 650px) {
+    .favorites-sidebar {
+        width: 180px;
+        padding: 25px 15px;
     }
 
-    .sidebar {
-        width: 100%;
-        min-height: auto;
-    }
-
-    .main-content {
+    .favorites-main {
+        width: calc(100% - 180px);
+        margin-left: 180px;
         padding: 20px;
     }
 
-    .favorite-banner {
-        padding: 25px;
-    }
-
-    .banner-content h2 {
-        font-size: 34px;
-    }
-
-    .big-heart {
-        font-size: 65px;
-    }
-
-    .artist-grid {
+    .artist-grid,
+    .album-grid {
         grid-template-columns: 1fr;
     }
 
+    .favorites-header h2 {
+        font-size: 27px;
+    }
 }

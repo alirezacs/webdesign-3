@@ -4,144 +4,201 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>NOCTURNE | Favorites</title>
-
     <link rel="stylesheet" href="style/style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<div class="favorites-container">
+    <div class="favorites-container">
 
-    <!-- SIDEBAR -->
+        <!-- SIDEBAR -->
+        <aside class="favorites-sidebar">
 
-    <aside class="sidebar">
+            <h1 class="favorites-logo">NOCTURNE<span>.</span></h1>
 
-        <h1 class="logo">NOCTURNE<span>.</span></h1>
+            <p class="favorites-menu-title">MENU</p>
 
-        <p class="menu-title">MENU</p>
+            <nav class="favorites-nav">
+                <a href="../../index.html">⌂ Home</a>
+                <a href="../discover/index.html">◉ Discover</a>
+                <a href="../explore/index.html">⌕ Explore</a>
+                <a href="index.html" class="active">♡ Favorites</a>
+            </nav>
 
-        <nav>
-            <a href="home.html">⌂ Home</a>
-            <a href="index.html">⌕ Discover</a>
-            <a href="explore.html">♫ Explore</a>
-            <a href="favorites.html" class="active">♡ Favorites</a>
-        </nav>
+            <p class="favorites-menu-title">YOUR LIBRARY</p>
 
-        <p class="menu-title">YOUR LIBRARY</p>
+            <nav class="favorites-nav">
+                <a href="#">♫ Playlists</a>
+                <a href="#">◷ Recently Played</a>
+                <a href="#">♡ Liked Songs</a>
+            </nav>
 
-        <nav>
-            <a href="playlists.html">▤ My Playlists</a>
-            <a href="recent.html">◷ Recently Played</a>
-            <a href="albums.html">▣ Albums</a>
-        </nav>
+            <div class="favorites-profile">
+                <div class="favorites-avatar">A</div>
 
-    </aside>
-
-
-    <!-- MAIN -->
-
-    <main class="main-content">
-
-        <header class="top-header">
-            <div>
-                <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
-                <h1>My Favorites <span>♡</span></h1>
-                <p>Your favorite music, all in one place.</p>
+                <div>
+                    <h4>My Profile</h4>
+                    <p>Music lover</p>
+                </div>
             </div>
 
-            <div class="user-profile">A</div>
-        </header>
+        </aside>
 
+        <!-- MAIN CONTENT -->
+        <main class="favorites-main">
 
-        <!-- BANNER -->
+            <header class="favorites-header">
 
-        <section class="favorite-banner">
+                <div>
+                    <p class="favorites-subtitle">YOUR PERSONAL COLLECTION</p>
+                    <h2>My Favorites</h2>
+                    <p class="favorites-description">
+                        All the sounds that feel like home.
+                    </p>
+                </div>
 
-            <div class="banner-content">
-                <span>YOUR MUSIC COLLECTION</span>
+                <div class="favorites-user">A</div>
 
-                <h2>Some songs<br>stay forever.</h2>
+            </header>
 
-                <p>
-                    The sounds you love.
-                    The feelings you keep.
-                </p>
-            </div>
+            <!-- FAVORITE ARTISTS -->
+            <section class="favorites-section">
 
-            <div class="big-heart">♡</div>
+                <div class="favorites-section-header">
+                    <h2>Favorite Artists</h2>
+                    <span>04 Artists</span>
+                </div>
 
-        </section>
+                <div class="artist-grid">
 
+                    <article class="artist-card">
+                        <img src="images/artist1.jpg" alt="Billie Eilish">
+                        <h3>Billie Eilish</h3>
+                        <p>Alternative Pop</p>
+                    </article>
 
-        <!-- SONGS -->
+                    <article class="artist-card">
+                        <img src="images/artist2.jpg" alt="Lana Del Rey">
+                        <h3>Lana Del Rey</h3>
+                        <p>Dream Pop</p>
+                    </article>
 
-        <section class="section">
+                    <article class="artist-card">
+                        <img src="images/artist3.jpg" alt="TV Girl">
+                        <h3>TV Girl</h3>
+                        <p>Indie Pop</p>
+                    </article>
 
-            <div class="section-header">
-                <h2>Favorite Songs</h2>
-                <span>YOUR TOP TRACKS</span>
-            </div>
+                    <article class="artist-card">
+                        <img src="images/artist4.jpg" alt="Artist 4">
+                        <h3>Artist Four</h3>
+                        <p>Indie / Alternative</p>
+                    </article>
 
-            <div class="song-list" id="fSong">
+                </div>
 
-                <div class="song">
-                    <img src="images/album1.jpg" alt="Album cover">
+            </section>
 
-                    <div class="song-details">
-                        <h3>Wildflower</h3>
+            <!-- FAVORITE ALBUMS -->
+            <section class="favorites-section">
+
+                <div class="favorites-section-header">
+                    <h2>Favorite Albums</h2>
+                    <span>04 Albums</span>
+                </div>
+
+                <div class="album-grid">
+
+                    <article class="album-card">
+                        <img src="images/album1.jpg" alt="Album cover">
+                        <h3>Happier Than Ever</h3>
                         <p>Billie Eilish</p>
+                        <span class="album-year">2021</span>
+                    </article>
+
+                    <article class="album-card">
+                        <img src="images/album2.jpg" alt="Album cover">
+                        <h3>Born To Die</h3>
+                        <p>Lana Del Rey</p>
+                        <span class="album-year">2012</span>
+                    </article>
+
+                    <article class="album-card">
+                        <img src="images/album3.jpg" alt="Album cover">
+                        <h3>Who Really Cares</h3>
+                        <p>TV Girl</p>
+                        <span class="album-year">2016</span>
+                    </article>
+
+                    <article class="album-card">
+                        <img src="images/album4.jpg" alt="Album cover">
+                        <h3>When We All Fall Asleep</h3>
+                        <p>Billie Eilish</p>
+                        <span class="album-year">2019</span>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- FAVORITE SONGS -->
+            <section class="favorites-section">
+
+                <div class="favorites-section-header">
+                    <h2>Favorite Songs</h2>
+                    <span>04 Songs</span>
+                </div>
+
+                <div class="favorite-song-list">
+
+                    <div class="favorite-song">
+                        <img src="images/album1.jpg" alt="Song cover">
+                        <div class="song-info">
+                            <h4>Birds of a Feather</h4>
+                            <p>Billie Eilish</p>
+                        </div>
+                        <span>3:30</span>
+                        <span class="heart">♥</span>
                     </div>
 
-                    <span class="duration">4:21</span>
-                    <span class="heart">♥</span>
+                    <div class="favorite-song">
+                        <img src="images/album2.jpg" alt="Song cover">
+                        <div class="song-info">
+                            <h4>Summertime Sadness</h4>
+                            <p>Lana Del Rey</p>
+                        </div>
+                        <span>4:25</span>
+                        <span class="heart">♥</span>
+                    </div>
+
+                    <div class="favorite-song">
+                        <img src="images/album3.jpg" alt="Song cover">
+                        <div class="song-info">
+                            <h4>Lovers Rock</h4>
+                            <p>TV Girl</p>
+                        </div>
+                        <span>3:33</span>
+                        <span class="heart">♥</span>
+                    </div>
+
+                    <div class="favorite-song">
+                        <img src="images/album4.jpg" alt="Song cover">
+                        <div class="song-info">
+                            <h4>Ocean Eyes</h4>
+                            <p>Billie Eilish</p>
+                        </div>
+                        <span>3:20</span>
+                        <span class="heart">♥</span>
+                    </div>
+
                 </div>
 
+            </section>
 
-            </div>
+        </main>
 
-        </section>
-
-
-        <!-- ARTISTS -->
-
-        <section class="section">
-
-            <div class="section-header">
-                <h2>Favorite Artists</h2>
-                <span>YOUR ARTISTS</span>
-            </div>
-
-            <div class="artist-grid">
-
-                <div class="artist-card">
-                    <div class="artist-image">B</div>
-                    <h3>Billie Eilish</h3>
-                    <p>Alternative Pop</p>
-                </div>
-
-                <div class="artist-card">
-                    <div class="artist-image">L</div>
-                    <h3>Lana Del Rey</h3>
-                    <p>Dream Pop</p>
-                </div>
-
-                <div class="artist-card">
-                    <div class="artist-image">T</div>
-                    <h3>TV Girl</h3>
-                    <p>Indie Pop</p>
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-</div>
+    </div>
 
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js" integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

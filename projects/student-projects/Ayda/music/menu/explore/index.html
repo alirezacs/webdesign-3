@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCTURNE | Explore</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+    <div class="explore-container">
+
+        <!-- SIDEBAR -->
+        <aside class="explore-sidebar">
+
+            <h1 class="explore-logo">NOCTURNE<span>.</span></h1>
+
+            <p class="explore-menu-title">MENU</p>
+
+            <nav class="explore-nav">
+                <a href="../../index.html">⌂ Home</a>
+                <a href="../discover/index.html">◉ Discover</a>
+                <a href="../explore/index.html" class="active">⌕ Explore</a>
+                <a href="../favorite/index.html">♡ Favorites</a>
+            </nav>
+
+            <p class="explore-menu-title">YOUR LIBRARY</p>
+
+            <nav class="explore-nav">
+                <a href="#">♫ Playlists</a>
+                <a href="#">◷ Recently Played</a>
+                <a href="#">♡ Liked Songs</a>
+            </nav>
+
+            <div class="explore-profile">
+                <div class="explore-avatar">A</div>
+                <div>
+                    <h4>My Profile</h4>
+                    <p>Music lover</p>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="explore-main">
+
+            <header class="explore-header">
+                <div>
+                    <p class="explore-small-title">DISCOVER SOMETHING NEW</p>
+                    <h2>Explore Music</h2>
+                    <p class="explore-subtitle">
+                        Find your next favorite sound.
+                    </p>
+                </div>
+
+                <div class="explore-user">A</div>
+            </header>
+
+            <!-- SEARCH -->
+            <section class="explore-search-section">
+                <h2>What are you looking for?</h2>
+
+                <div class="explore-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search songs, artists, albums...">
+                </div>
+            </section>
+
+            <!-- GENRES -->
+            <section class="explore-section">
+
+                <div class="explore-section-header">
+                    <h2>Browse by Genre</h2>
+                    <a href="#">View all</a>
+                </div>
+
+                <div class="explore-genre-grid">
+
+                    <div class="genre-card genre-pop">
+                        <span>01</span>
+                        <h3>Pop</h3>
+                    </div>
+
+                    <div class="genre-card genre-indie">
+                        <span>02</span>
+                        <h3>Indie</h3>
+                    </div>
+
+                    <div class="genre-card genre-rock">
+                        <span>03</span>
+                        <h3>Rock</h3>
+                    </div>
+
+                    <div class="genre-card genre-rnb">
+                        <span>04</span>
+                        <h3>R&B</h3>
+                    </div>
+
+                    <div class="genre-card genre-dream">
+                        <span>05</span>
+                        <h3>Dream Pop</h3>
+                    </div>
+
+                    <div class="genre-card genre-alternative">
+                        <span>06</span>
+                        <h3>Alternative</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- POPULAR SONGS -->
+            <section class="explore-section">
+
+                <div class="explore-section-header">
+                    <h2>Popular Right Now</h2>
+                    <a href="#">See all</a>
+                </div>
+
+                <div class="explore-song-list" id="explor"> 
+
+                    <div class="explore-song">
+                        <img src="images/album1.jpg" alt="Album cover">
+
+                        <div class="song-info">
+                            <h4>Birds of a Feather</h4>
+                            <p>Billie Eilish</p>
+                        </div>
+
+                        <span class="song-duration">3:30</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MOOD -->
+            <section class="explore-section">
+
+                <div class="explore-section-header">
+                    <h2>Explore by Mood</h2>
+                </div>
+
+                <div class="explore-mood-grid">
+
+                    <div class="mood-card mood-night">
+                        <p>FOR QUIET NIGHTS</p>
+                        <h3>Midnight<br>Dreams</h3>
+                    </div>
+
+                    <div class="mood-card mood-sad">
+                        <p>FOR YOUR FEELINGS</p>
+                        <h3>Beautiful<br>Melancholy</h3>
+                    </div>
+
+                    <div class="mood-card mood-chill">
+                        <p>TAKE IT SLOW</p>
+                        <h3>Slow<br>Moments</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js"
+    integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="js/script.js"></script>
+
+</html>

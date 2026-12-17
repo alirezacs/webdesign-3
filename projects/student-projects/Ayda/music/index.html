@@ -1,94 +1,114 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>NOCTURNE | Music Beyond Midnight</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCTURNE | Home</title>
     <link rel="stylesheet" href="style/style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <div class="container">
+    <div class="home-container">
 
-        <aside class="sidebar">
+        <aside class="home-sidebar">
+            <h1 class="home-logo">NOCTURNE<span>.</span></h1>
 
-            <h1 class="logo">NOCTURNE<span>.</span></h1>
+            <p class="home-menu-title">MENU</p>
 
-            <nav>
-                <p class="nav-title">MENU</p>
-
-                <a href="#">⌂ Home</a>
-                <a href="#">⌕ Discover</a>
-                <a href="#">♫ Explore</a>
-                <a href="#">♡ Favorites</a>
-
-                <p class="nav-title">YOUR LIBRARY</p>
-
-                <a href="#">My Playlists</a>
-                <a href="#">Recently Played</a>
-                <a href="#">Albums</a>
+            <nav class="home-nav">
+                <a href="index.html" class="active">⌂ Home</a>
+                <a href="menu/discover/index.html">◉ Discover</a>
+                <a href="menu/explore/index.html">⌕ Explore</a>
+                <a href="menu/favorite/index.html">♡ Favorites</a>
             </nav>
 
+            <p class="home-menu-title">YOUR LIBRARY</p>
+
+            <nav class="home-nav">
+                <a href="#">♫ Playlists</a>
+                <a href="#">◷ Recently Played</a>
+                <a href="#">♡ Liked Songs</a>
+            </nav>
+
+            <div class="home-profile">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <h4>My Profile</h4>
+                    <p>Music lover</p>
+                </div>
+            </div>
         </aside>
 
-        <main class="main-content">
+        <main class="home-main">
 
-            <header class="topbar">
-
-                <input type="text"
-                       placeholder="Search songs, artists...">
-
-                <div class="profile">A</div>
-
-            </header>
-
-            <section class="hero">
-
-                <p>YOUR DAILY SOUNDTRACK</p>
-
-                <h2>Feel every<br>
-                frequency.</h2>
-
-                <p>
-                    Discover music that speaks
-                    when words can't.
-                </p>
-
-                <button>Explore Music ↗</button>
-
-            </section>
-
-            <section class="music-section">
-
-                <h2>Recently Played</h2>
-
-                <div class="music-grid" id="album">
-
-                    <div class="music-card">
-                        <img src="img/eilish no_ 2.jfif">
-                        <h3>Billie Eilish</h3>
-                        <p>Artist Billie Eilish</p>
-                    </div>
-
-                    
-
+            <header class="home-header">
+                <div>
+                    <p class="home-date">YOUR PERSONAL MUSIC SPACE</p>
+                    <h2>Welcome back.</h2>
+                    <p class="home-subtitle">Let the music speak for you.</p>
                 </div>
 
+                <div class="home-user">A</div>
+            </header>
+
+            <section class="home-hero">
+                <div class="hero-content">
+                    <span class="hero-label">FEATURED PLAYLIST</span>
+                    <h1>Lost in<br>the feeling.</h1>
+                    <p>A collection of songs for the quiet moments.</p>
+                    <button class="hero-button">▶ Listen now</button>
+                </div>
+            </section>
+
+            <section class="home-section">
+                <div class="home-section-header">
+                    <h2>Recently Played</h2>
+                    <a href="#">See all</a>
+                </div>
+
+                <div class="home-music-grid " id="album">
+
+                    <article class="home-music-card">
+                        <img src="images/album1.jpg" alt="Album cover">
+                        <h3>Happier Than Ever</h3>
+                        <p>Billie Eilish</p>
+                    </article>
+
+
+
+                </div>
+            </section>
+
+            <section class="home-section">
+                <div class="home-section-header">
+                    <h2>Made for you</h2>
+                    <a href="#">See all</a>
+                </div>
+
+                <div class="home-featured-grid">
+                    <div class="home-featured-card">
+                        <span>01 / MOOD</span>
+                        <h3>Midnight<br>Thoughts</h3>
+                        <p>For your late night hours.</p>
+                    </div>
+
+                    <div class="home-featured-card second-card">
+                        <span>02 / MOOD</span>
+                        <h3>Soft<br>Melancholy</h3>
+                        <p>Beautiful songs, quiet feelings.</p>
+                    </div>
+                </div>
             </section>
 
         </main>
-
     </div>
 
 </body>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js" integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js"
+    integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="js/script.js"></script>
+
 </html>

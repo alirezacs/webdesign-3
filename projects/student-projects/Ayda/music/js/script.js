@@ -6,11 +6,11 @@ const getMusic = async () => {
     album.innerHTML = '';
     music.map(music => {
         album.innerHTML += `
-            <div class="music-card">
-                <img src="${music.pic}">
-                <h3>${music.album}</h3>
+           <article class="home-music-card">
+                <img src="${music.pic}" alt="Album cover">
+                <h3>${music.nameSong}</h3>
                 <p>${music.artist}</p>
-            </div>
+            </article>
         `;
     });
 

@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,155 +8,299 @@
 }
 
 body {
-    background: #09090D;
-    color: #FFFFFF;
+    background-color: #09090D;
+    color: #F5F3FA;
     font-family: 'Space Grotesk', sans-serif;
 }
 
-.container {
+.home-container {
     display: flex;
     min-height: 100vh;
 }
 
-.sidebar {
+/* SIDEBAR */
+
+.home-sidebar {
     width: 250px;
-    background: #101017;
+    min-height: 100vh;
+    background-color: #101017;
     padding: 35px 25px;
+    position: fixed;
+    left: 0;
+    top: 0;
 }
 
-.logo {
+.home-logo {
     font-size: 25px;
     letter-spacing: 2px;
     margin-bottom: 55px;
 }
 
-.logo span {
+.home-logo span {
     color: #A78BFA;
 }
 
-.nav-title {
-    color: #77778B;
+.home-menu-title {
+    color: #686777;
     font-size: 11px;
-    margin: 30px 0 15px;
     letter-spacing: 2px;
+    margin: 30px 0 15px;
 }
 
-nav a {
-    display: block;
-    color: #A5A5B5;
+.home-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.home-nav a {
     text-decoration: none;
+    color: #92909F;
     padding: 13px;
-    margin-bottom: 7px;
-    border-radius: 10px;
+    border-radius: 9px;
     transition: 0.3s;
 }
 
-nav a:hover {
-    background: #242033;
+.home-nav a:hover,
+.home-nav a.active {
     color: #C4B5FD;
+    background-color: #211B31;
 }
 
-.main-content {
-    flex: 1;
-    padding: 35px 45px;
-}
-
-.topbar {
+.home-profile {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    margin-bottom: 40px;
+    gap: 12px;
 }
 
-.topbar input {
-    width: 350px;
-    padding: 14px 18px;
-    border-radius: 12px;
-    border: 1px solid #292936;
-    background: #14141D;
-    color: white;
-    outline: none;
-}
-
-.profile {
+.profile-avatar,
+.home-user {
     width: 42px;
     height: 42px;
-    background: #A78BFA;
+    border-radius: 50%;
+    background-color: #A78BFA;
     color: #09090D;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 50%;
+    font-weight: bold;
 }
 
-.hero {
-    padding: 55px;
-    border-radius: 20px;
-    background: linear-gradient(
-        120deg,
-        #302044,
-        #171323,
-        #11111A
-    );
-    min-height: 280px;
+.home-profile h4 {
+    font-size: 13px;
 }
 
-.hero p {
-    color: #B8A4E8;
-    margin-bottom: 18px;
+.home-profile p {
+    color: #777586;
+    font-size: 11px;
+    margin-top: 4px;
 }
 
-.hero h2 {
-    font-size: 55px;
+/* MAIN */
+
+.home-main {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 40px 50px;
+}
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.home-date {
+    color: #A78BFA;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.home-header h2 {
+    font-size: 34px;
+}
+
+.home-subtitle {
+    color: #858393;
+    margin-top: 8px;
+}
+
+.home-user {
+    width: 45px;
+    height: 45px;
+}
+
+/* HERO */
+
+.home-hero {
+    min-height: 300px;
+    border-radius: 18px;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #21172F, #49346B, #171322);
+    margin-bottom: 45px;
+}
+
+.hero-label {
+    color: #D0BCFF;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
     line-height: 1.1;
-    margin-bottom: 20px;
+    margin: 18px 0;
 }
 
-button {
-    margin-top: 20px;
-    padding: 13px 25px;
-    background: #A78BFA;
+.hero-content p {
+    color: #D0C8DE;
+    margin-bottom: 22px;
+}
+
+.hero-button {
+    background-color: #C4B5FD;
+    color: #171322;
     border: none;
-    border-radius: 9px;
+    border-radius: 25px;
+    padding: 12px 25px;
     font-weight: bold;
     cursor: pointer;
 }
 
-.music-section {
-    margin-top: 45px;
+/* MUSIC SECTION */
+
+.home-section {
+    margin-bottom: 45px;
 }
 
-.music-section h2 {
-    margin-bottom: 25px;
+.home-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
 }
 
-.music-grid {
+.home-section-header h2 {
+    font-size: 22px;
+}
+
+.home-section-header a {
+    color: #A78BFA;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.home-music-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
 }
 
-.music-card {
-    background: #14141D;
-    padding: 15px;
-    border-radius: 15px;
+.home-music-card {
+    background-color: #12121B;
+    padding: 13px;
+    border-radius: 13px;
     transition: 0.3s;
 }
 
-.music-card:hover {
-    transform: translateY(-7px);
-    background: #211D2D;
+.home-music-card:hover {
+    background-color: #1D1A29;
+    transform: translateY(-5px);
 }
 
-.music-card img {
+.home-music-card img {
     width: 100%;
-    aspect-ratio: 1;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 12px;
+    border-radius: 9px;
+    margin-bottom: 13px;
 }
 
-.music-card p {
-    color: #888899;
-    margin-top: 5px;
+.home-music-card h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.home-music-card p {
+    color: #858393;
+    font-size: 12px;
+}
+
+/* FEATURED CARDS */
+
+.home-featured-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.home-featured-card {
+    min-height: 190px;
+    padding: 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #322348, #171322);
+}
+
+.home-featured-card span {
+    color: #C4B5FD;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.home-featured-card h3 {
+    font-size: 27px;
+    margin: 15px 0 8px;
+}
+
+.home-featured-card p {
+    color: #AAA4B8;
+    font-size: 12px;
+}
+
+.second-card {
+    background: linear-gradient(135deg, #30202D, #171322);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .home-music-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-main {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .home-sidebar {
+        width: 180px;
+        padding: 25px 15px;
+    }
+
+    .home-main {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .home-music-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
 }

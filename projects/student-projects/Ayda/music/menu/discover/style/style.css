@@ -1,0 +1,410 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090D;
+    color: #F5F3FA;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.discover-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.discover-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #101017;
+    padding: 35px 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.discover-logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 55px;
+}
+
+.discover-logo span {
+    color: #A78BFA;
+}
+
+.discover-menu-title {
+    color: #686777;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+}
+
+.discover-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.discover-nav a {
+    text-decoration: none;
+    color: #92909F;
+    padding: 13px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.discover-nav a:hover,
+.discover-nav a.active {
+    color: #C4B5FD;
+    background: #211B31;
+}
+
+.discover-profile {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.discover-avatar,
+.discover-user {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #A78BFA;
+    color: #09090D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.discover-profile h4 {
+    font-size: 13px;
+}
+
+.discover-profile p {
+    color: #777586;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* MAIN */
+
+.discover-main {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 40px 50px;
+}
+
+.discover-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.discover-small-title {
+    color: #A78BFA;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.discover-header h2 {
+    font-size: 35px;
+}
+
+.discover-subtitle {
+    color: #858393;
+    margin-top: 8px;
+}
+
+.discover-user {
+    width: 45px;
+    height: 45px;
+}
+
+/* FEATURED */
+
+.discover-featured {
+    min-height: 300px;
+    border-radius: 18px;
+    padding: 40px;
+    background: linear-gradient(110deg, #21172F, #49346B, #171322);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 45px;
+}
+
+.featured-content {
+    position: relative;
+    z-index: 2;
+}
+
+.featured-label {
+    color: #D0BCFF;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.featured-content h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.featured-content p {
+    color: #D0C8DE;
+    max-width: 380px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.featured-button {
+    background: #C4B5FD;
+    color: #171322;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 25px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.featured-decoration {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    margin-right: 50px;
+}
+
+.decoration-circle {
+    width: 220px;
+    height: 220px;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    box-shadow: 0 0 60px rgba(196,181,253,0.3);
+}
+
+.circle-two {
+    width: 150px;
+    height: 150px;
+    top: 45px;
+    left: 45px;
+    border-color: rgba(255,255,255,0.5);
+}
+
+/* SECTIONS */
+
+.discover-section {
+    margin-bottom: 45px;
+}
+
+.discover-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.discover-section-header h2 {
+    font-size: 22px;
+}
+
+.discover-section-header a {
+    color: #A78BFA;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* ALBUMS */
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.discover-album {
+    background: #12121B;
+    padding: 13px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.discover-album:hover {
+    background: #1D1A29;
+    transform: translateY(-5px);
+}
+
+.discover-album img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 13px;
+}
+
+.discover-album h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.discover-album p {
+    color: #858393;
+    font-size: 12px;
+}
+
+/* ARTISTS */
+
+.artist-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.discover-artist {
+    background: #12121B;
+    padding: 15px;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.discover-artist:hover {
+    background: #1D1A29;
+    transform: translateY(-5px);
+}
+
+.discover-artist img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 13px;
+}
+
+.discover-artist h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.discover-artist p {
+    color: #858393;
+    font-size: 12px;
+}
+
+/* NEW RELEASE */
+
+.release-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: #12121B;
+    border-radius: 14px;
+}
+
+.release-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.release-info {
+    flex: 1;
+}
+
+.release-info span {
+    color: #A78BFA;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.release-info h3 {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.release-info p {
+    color: #858393;
+    font-size: 12px;
+}
+
+.release-tag {
+    color: #C4B5FD;
+    border: 1px solid #554276;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .discover-main {
+        padding: 30px;
+    }
+
+    .album-grid,
+    .artist-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-decoration {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .discover-sidebar {
+        width: 180px;
+        padding: 25px 15px;
+    }
+
+    .discover-main {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .album-grid,
+    .artist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .discover-header h2 {
+        font-size: 27px;
+    }
+
+    .featured-content h1 {
+        font-size: 35px;
+    }
+
+    .featured-decoration {
+        display: none;
+    }
+
+    .release-tag {
+        display: none;
+    }
+}

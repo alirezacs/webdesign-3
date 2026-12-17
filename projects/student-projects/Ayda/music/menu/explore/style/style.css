@@ -1,0 +1,384 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090D;
+    color: #F5F3FA;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.explore-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.explore-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #101017;
+    padding: 35px 25px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.explore-logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 55px;
+}
+
+.explore-logo span {
+    color: #A78BFA;
+}
+
+.explore-menu-title {
+    color: #686777;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+}
+
+.explore-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.explore-nav a {
+    text-decoration: none;
+    color: #92909F;
+    padding: 13px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.explore-nav a:hover,
+.explore-nav a.active {
+    color: #C4B5FD;
+    background: #211B31;
+}
+
+.explore-profile {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.explore-avatar,
+.explore-user {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #A78BFA;
+    color: #09090D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.explore-profile h4 {
+    font-size: 13px;
+}
+
+.explore-profile p {
+    color: #777586;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* MAIN */
+
+.explore-main {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 40px 50px;
+}
+
+.explore-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.explore-small-title {
+    color: #A78BFA;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.explore-header h2 {
+    font-size: 34px;
+}
+
+.explore-subtitle {
+    color: #858393;
+    margin-top: 8px;
+}
+
+.explore-user {
+    width: 45px;
+    height: 45px;
+}
+
+/* SEARCH */
+
+.explore-search-section {
+    margin-bottom: 45px;
+}
+
+.explore-search-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.explore-search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #15151F;
+    border: 1px solid #292538;
+    border-radius: 12px;
+    padding: 17px 20px;
+}
+
+.explore-search span {
+    color: #A78BFA;
+    font-size: 25px;
+}
+
+.explore-search input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.explore-search input::placeholder {
+    color: #777586;
+}
+
+/* SECTION */
+
+.explore-section {
+    margin-bottom: 45px;
+}
+
+.explore-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.explore-section-header h2 {
+    font-size: 21px;
+}
+
+.explore-section-header a {
+    color: #A78BFA;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* GENRES */
+
+.explore-genre-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.genre-card {
+    height: 130px;
+    border-radius: 13px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.genre-card:hover {
+    transform: translateY(-5px);
+}
+
+.genre-card span {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.genre-card h3 {
+    font-size: 22px;
+}
+
+.genre-pop {
+    background: linear-gradient(135deg, #553B75, #251B37);
+}
+
+.genre-indie {
+    background: linear-gradient(135deg, #355D61, #172B32);
+}
+
+.genre-rock {
+    background: linear-gradient(135deg, #78444E, #321D2B);
+}
+
+.genre-rnb {
+    background: linear-gradient(135deg, #71533D, #30251F);
+}
+
+.genre-dream {
+    background: linear-gradient(135deg, #48517D, #20233C);
+}
+
+.genre-alternative {
+    background: linear-gradient(135deg, #53664A, #202D25);
+}
+
+/* SONG LIST */
+
+.explore-song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.explore-song {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background: #12121B;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.explore-song:hover {
+    background: #1D1A29;
+}
+
+.explore-song img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.song-info {
+    flex: 1;
+}
+
+.song-info h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.song-info p {
+    color: #858393;
+    font-size: 12px;
+}
+
+.song-duration {
+    color: #858393;
+    font-size: 12px;
+    margin-right: 15px;
+}
+
+/* MOOD */
+
+.explore-mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.mood-card {
+    min-height: 180px;
+    padding: 22px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.mood-card:hover {
+    transform: translateY(-5px);
+}
+
+.mood-card p {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #D4C9E8;
+}
+
+.mood-card h3 {
+    font-size: 25px;
+}
+
+.mood-night {
+    background: linear-gradient(135deg, #49346B, #171322);
+}
+
+.mood-sad {
+    background: linear-gradient(135deg, #713D59, #291B2A);
+}
+
+.mood-chill {
+    background: linear-gradient(135deg, #365D65, #17282D);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .explore-main {
+        padding: 30px;
+    }
+
+    .explore-genre-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .explore-mood-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .explore-sidebar {
+        width: 180px;
+        padding: 25px 15px;
+    }
+
+    .explore-main {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .explore-genre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .explore-header h2 {
+        font-size: 27px;
+    }
+}
