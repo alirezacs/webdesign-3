@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "title": "Iphone 20 PRO MAX",
+      "storage": "1T",
+      "color": "Black",
+      "id": "EY_xjbWS2Tw"
+    },
+    {
+      "title": "Iphone 14 PRO MAX",
+      "storage": "256G",
+      "color": "Silver",
+      "id": "3XxLtF8M4A8"
+    },
+    {
+      "title": "Iphone 14 PRO MAX",
+      "storage": "256G",
+      "color": "Silver",
+      "id": "ivI4Bo_UpBY"
+    },
+    {
+      "title": "Samsung s25 Ultra",
+      "storage": "256G",
+      "color": "White",
+      "id": "xwTolJ--KTo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

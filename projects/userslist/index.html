@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Users List</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+    padding: 35px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.user-count {
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 10px 17px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Search */
+.search-box {
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+/* User Grid */
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* User Card */
+.user-card {
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    border: 1px solid #e8edf4;
+    transition: 0.25s;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+}
+
+/* User Header */
+.user-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.user-name {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.username {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* User Information */
+.info {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 14px 0;
+    font-size: 13px;
+    color: #475569;
+    overflow-wrap: anywhere;
+}
+
+.info-icon {
+    font-size: 16px;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #edf0f5;
+    margin: 18px 0;
+}
+
+/* Company */
+.company {
+    background: #f8fafc;
+    padding: 14px;
+    border-radius: 9px;
+}
+
+.company h4 {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.company p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.website {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .users-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div>
+            <h1>Users</h1>
+            <p>Manage and view all registered users</p>
+        </div>
+
+        <div class="user-count">
+            10 Users
+        </div>
+    </div>
+
+    <!-- Search UI (visual only) -->
+    <div class="search-box">
+        <input
+            type="text"
+            placeholder="Search users..."
+        >
+    </div>
+
+    <!-- Users -->
+    <div class="users-grid" id="usersGrid">
+
+        <!-- User 1 -->
+        <div class="user-card">
+            <div class="user-header">
+                <div class="avatar">LG</div>
+                <div>
+                    <div class="user-name">Leanne Graham</div>
+                    <div class="username">@Bret</div>
+                </div>
+            </div>
+
+            <div class="info">
+                <span class="info-icon">✉️</span>
+                <span>Sincere@april.biz</span>
+            </div>
+
+            <div class="info">
+                <span class="info-icon">📞</span>
+                <span>1-770-736-8031 x56442</span>
+            </div>
+
+            <div class="info">
+                <span class="info-icon">📍</span>
+                <span>Kulas Light, Gwenborough</span>
+            </div>
+
+            <div class="info">
+                <span class="info-icon">🌐</span>
+                <a href="https://hildegard.org" class="website">
+                    hildegard.org
+                </a>
+            </div>
+
+            <hr class="divider">
+
+            <div class="company">
+                <h4>Romaguera-Crona</h4>
+                <p>Multi-layered client-server neural-net</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js" integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="./js/script.js"></script>
+</body>
+</html>
