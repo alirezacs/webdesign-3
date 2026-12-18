@@ -141,24 +141,32 @@
     ],
     "favoriteAlbum": [
         {
-            "sName": "B",
+            "pic": "../../img/bill.jfif",
+            "alt":"Album cover",
+            "albumName": "When We All Fall Asleep",
             "nameArtist": "Billie Eilish",
-            "genres": "Alternative Pop"
+            "year": "2019"
         },
         {
-            "sName": "I",
+            "pic": "../../img/Isabel LaRosa (1).jfif",
+            "alt":"Album cover",
+            "albumName": "Raven",
             "nameArtist": "Isabel LaRosa",
-            "genres": "Alternative Pop"
+            "year": "2025"
         },
         {
-            "sName": "L",
-            "nameArtist": "Lana Del Rey ",
-            "genres": "Dream Pop"
+            "pic": "../../img/Tv girl!!.jfif",
+            "alt":"Album cover",
+            "albumName": "Who Really Cares",
+            "nameArtist": "TV Girl",
+            "year": "2016"
         },
         {
-            "sName": "T",
-            "nameArtist": "TV Girl  ",
-            "genres": "Indie Pop"
+            "pic": "../../img/rey.jfif",
+            "alt":"Album cover",
+            "albumName": "Born To Die",
+            "nameArtist": "Lana Del Rey",
+            "year": "2012"
         }
     ]
 }
