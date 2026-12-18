@@ -168,5 +168,39 @@
             "nameArtist": "Lana Del Rey",
             "year": "2012"
         }
+    ],
+    "favSong":[
+        {
+            "pic": "../../img/✮bill.jfif",
+            "alt": "Song cover",
+            "nSong": "Ocean Eyes",
+            "artist": "Billie Eilish",
+            "time": "3:20",
+            "heart": "♥"
+        },
+        {
+            "pic": "../../img/LaRosa 🖤.jfif",
+            "alt": "Song cover",
+            "nSong": "Haunted",
+            "artist": "Isabel LaRosa",
+            "time": "2:17",
+            "heart": "♥"
+        },
+        {
+            "pic": "../../img/girl!!.jfif",
+            "alt": "Song cover",
+            "nSong": "Lovers Rock",
+            "artist": "TV Girl",
+            "time": "3:33",
+            "heart": "♥"
+        },
+        {
+            "pic": "../../img/ldr.jfif",
+            "alt": "Song cover",
+            "nSong": "Summertime Sadness",
+            "artist": "Lana Del Rey",
+            "time": "4:25",
+            "heart": "♥"
+        }
     ]
 }

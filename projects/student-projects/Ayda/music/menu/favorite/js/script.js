@@ -40,3 +40,27 @@ const getGenres = async () => {
 
 }
 getGenres();
+
+const getFsong = async () => {
+    const response = await axios.get("http://localhost:3000/favSong");
+    const favSong = response.data;
+
+
+    let song = document.getElementById('song');
+    song.innerHTML = '';
+    favSong.map(favSong => {
+        song.innerHTML += `
+              <div class="favorite-song">
+                    <img src="${favSong.pic}" alt="${favSong.alt}">
+                    <div class="song-info">
+                        <h4>${favSong.nSong}</h4>
+                        <p>${favSong.artist}</p>
+                    </div>
+                    <span>${favSong.time}</span>
+                    <span class="heart">${favSong.heart}</span>
+                </div>
+        `;
+    });
+
+}
+getFsong();
