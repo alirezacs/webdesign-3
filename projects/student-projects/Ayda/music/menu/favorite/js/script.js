@@ -1,22 +1,16 @@
 const getSong = async () => {
-    const response = await axios.get("http://localhost:3000/favoriteSongs");
-    const favoriteSongs = response.data;
+    const response = await axios.get("http://localhost:3000/favoriteArtist");
+    const favoriteArtist = response.data;
 
     let fSong = document.getElementById('fSong');
     fSong.innerHTML = '';
-    favoriteSongs.map(favoriteSongs => {
+    favoriteArtist.map(favoriteArtist => {
         fSong.innerHTML += `
-              <div class="song">
-                    <img src="${favoriteSongs.albumCover}" alt="Album cover">
-
-                    <div class="song-details">
-                        <h3>${favoriteSongs.nameSong}</h3>
-                        <p>${favoriteSongs.artist}</p>
-                    </div>
-
-                    <span class="duration">${favoriteSongs.duration}</span>
-                    <span class="heart">${favoriteSongs.heart}</span>
-                </div>
+              <article class="artist-card">
+                        <img src="${favoriteArtist.pic}" alt="${favoriteArtist.alt}">
+                        <h3>${favoriteArtist.artist}</h3>
+                        <p>${favoriteArtist.p}</p>
+                    </article>
         `;
     });
 
