@@ -202,5 +202,103 @@
             "time": "4:25",
             "heart": "♥"
         }
+    ],
+    "songList":[
+        {
+            "numb": "01",
+            "nSong": "Birds of a Feather",
+            "artist": "Billie Eilish",
+            "nAlbum": "HIT ME HARD AND SOFT",
+            "time": "3:30",
+            "play": "▶"
+        },
+        {
+            "numb": "02",
+            "nSong": "Wildflower",
+            "artist": "Billie Eilish",
+            "nAlbum": "HIT ME HARD AND SOFT",
+            "time": "4:21",
+            "play": "▶"
+        },
+        {
+            "numb": "03",
+            "nSong": "We Fell in Love in October",
+            "artist": "Girl in Red",
+            "nAlbum": "CHAPTER 1",
+            "time": "3:05",
+            "play": "▶"
+        },
+        {
+            "numb": "04",
+            "nSong": "No One Noticed",
+            "artist": "The Marías",
+            "nAlbum": "SUBMARINE",
+            "time": "3:56",
+            "play": "▶"
+        },
+        {
+            "numb": "05",
+            "nSong": "Apocalypse",
+            "artist": "Cigarettes After Sex",
+            "nAlbum": "CIGARETTES AFTER SEX",
+            "time": "4:50",
+            "play": "▶"
+        },
+        {
+            "numb": "06",
+            "nSong": "Pretty Girl",
+            "artist": "Clairo",
+            "nAlbum": "DIARY 001",
+            "time": "2:28",
+            "play": "▶"
+        },
+        {
+            "numb": "07",
+            "nSong": "Space Song",
+            "artist": "Beach House",
+            "nAlbum": "DEPRESSION CHERRY",
+            "time": "5:20",
+            "play": "▶"
+        },
+        {
+            "numb": "08",
+            "nSong": "Lovers Rock",
+            "artist": "TV Girl",
+            "nAlbum": "FRENCH EXIT",
+            "time": "3:33",
+            "play": "▶"
+        },
+        {
+            "numb": "09",
+            "nSong": "Moon Song",
+            "artist": "Phoebe Bridgers",
+            "nAlbum": "PUNISHER",
+            "time": "4:37",
+            "play": "▶"
+        },
+        {
+            "numb": "10",
+            "nSong": "Somebody Else",
+            "artist": "The 1975",
+            "nAlbum": "I LIKE IT WHEN YOU SLEEP",
+            "time": "5:47",
+            "play": "▶"
+        },
+        {
+            "numb": "11",
+            "nSong": "Glue Song",
+            "artist": "beabadoobee",
+            "nAlbum": "GLUE SONG",
+            "time": "2:15",
+            "play": "▶"
+        },
+        {
+            "numb": "12",
+            "nSong": "Nothing's Gonna Hurt You Baby",
+            "artist": "Cigarettes After Sex",
+            "nAlbum": "I.",
+            "time": "4:46",
+            "play": "▶"
+        }
     ]
 }

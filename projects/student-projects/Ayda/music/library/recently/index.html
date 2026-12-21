@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOCTURNE | Recently Played</title>
+
+    <link rel="stylesheet" href="../playlist/style/style.css">
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="home-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="home-sidebar">
+
+            <h1 class="home-logo">NOCTURNE<span>.</span></h1>
+
+            <p class="home-menu-title">MENU</p>
+
+            <nav class="home-nav">
+                <a href="../../index.html">⌂ Home</a>
+                <a href="../../menu/discover/index.html">◉ Discover</a>
+                <a href="../../menu/explore/index.html">⌕ Explore</a>
+                <a href="../../menu/favorite/index.html">♡ Favorites</a>
+            </nav>
+
+            <p class="home-menu-title">YOUR LIBRARY</p>
+
+            <nav class="home-nav">
+                <a href="../playlist/index.html">♫ Playlists</a>
+                <a href="index.html" class="active">◷ Recently Played</a>
+                <a href="../liked/index.html">♡ Liked Songs</a>
+            </nav>
+
+            <div class="home-profile">
+                <div class="profile-avatar">A</div>
+
+                <div>
+                    <h4>My Profile</h4>
+                    <p>Music lover</p>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <main class="home-main">
+
+            <header class="home-header">
+
+                <div>
+                    <p class="home-date">YOUR LISTENING HISTORY</p>
+                    <h2>Recently Played</h2>
+                    <p class="home-subtitle">
+                        Every song leaves a little memory.
+                    </p>
+                </div>
+
+                <div class="home-user">A</div>
+
+            </header>
+
+
+            <!-- HERO -->
+
+            <section class="recent-hero">
+
+                <div class="recent-hero-icon">
+                    <span>◷</span>
+                </div>
+
+                <div class="recent-hero-text">
+                    <span>YOUR MUSIC HISTORY</span>
+                    <h1>Back to<br>the moments.</h1>
+                    <p>
+                        Revisit the songs you've been listening to lately.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- RECENT SONGS -->
+
+            <section class="recent-section">
+
+                <div class="recent-heading">
+
+                    <div>
+                        <p>YOUR HISTORY</p>
+                        <h2>Recently Listened</h2>
+                    </div>
+
+                    <button id="clearHistory">Clear History</button>
+
+                </div>
+
+
+                <div class="recent-list" id="recentList" >
+
+                    <!-- Songs will appear here -->
+
+                </div>
+
+                <div class="empty-history" id="emptyHistory">
+                    <span>♫</span>
+                    <h3>No songs played yet</h3>
+                    <p>
+                        Your recently played songs will appear here.
+                    </p>
+                    <a href="../playlist/index.html">Explore your playlists →</a>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- MUSIC PLAYER -->
+
+        <footer class="music-player">
+
+            <div class="current-song">
+
+                <div class="mini-cover">♫</div>
+
+                <div>
+                    <h4 id="currentTitle">Choose a song</h4>
+                    <p id="currentArtist">NOCTURNE</p>
+                </div>
+
+            </div>
+
+
+            <div class="player-center">
+
+                <div class="player-buttons">
+                    <button id="prevBtn">⏮</button>
+                    <button id="playBtn" class="play-pause">▶</button>
+                    <button id="nextBtn">⏭</button>
+                </div>
+
+                <div class="progress-area">
+                    <span id="currentTime">0:00</span>
+                    <input type="range" id="progressBar" min="0" max="100" value="0">
+                    <span id="totalTime">0:00</span>
+                </div>
+
+            </div>
+
+
+            <div class="player-volume">
+                <span>♫</span>
+                <input type="range" id="volumeBar"
+                    min="0" max="1" step="0.01" value="0.7">
+            </div>
+
+            <audio id="audioPlayer"></audio>
+
+        </footer>
+
+    </div>
+
+    <script src="recently.js"></script>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js"
+    integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="js/script.js"></script>
+</html>

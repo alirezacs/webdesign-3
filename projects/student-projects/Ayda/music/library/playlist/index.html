@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -11,7 +10,8 @@
     <link rel="stylesheet" href="style/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -37,8 +37,8 @@
 
             <nav class="home-nav">
                 <a href="index.html" class="active">♫ Playlists</a>
-                <a href="#">◷ Recently Played</a>
-                <a href="#">♡ Liked Songs</a>
+                <a href="../recently/index.html">◷ Recently Played</a>
+                <a href="../liked/index.html">♡ Liked Songs</a>
             </nav>
 
             <div class="home-profile">
@@ -100,8 +100,6 @@
                     </p>
 
                     <div class="playlist-meta">
-                        <span>By Aida</span>
-                        <span>•</span>
                         <span>12 Songs</span>
                     </div>
 
@@ -128,7 +126,7 @@
                 </div>
 
 
-                <div class="song-list">
+                <div class="song-list" id="sList">
 
                     <div class="song-row" data-index="0">
                         <span class="song-number">01</span>
@@ -138,127 +136,6 @@
                         </div>
                         <span class="song-album">HIT ME HARD AND SOFT</span>
                         <span class="song-duration">3:30</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="1">
-                        <span class="song-number">02</span>
-                        <div class="song-name">
-                            <h3>Wildflower</h3>
-                            <p>Billie Eilish</p>
-                        </div>
-                        <span class="song-album">HIT ME HARD AND SOFT</span>
-                        <span class="song-duration">4:21</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="2">
-                        <span class="song-number">03</span>
-                        <div class="song-name">
-                            <h3>We Fell in Love in October</h3>
-                            <p>Girl in Red</p>
-                        </div>
-                        <span class="song-album">CHAPTER 1</span>
-                        <span class="song-duration">3:05</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="3">
-                        <span class="song-number">04</span>
-                        <div class="song-name">
-                            <h3>No One Noticed</h3>
-                            <p>The Marías</p>
-                        </div>
-                        <span class="song-album">SUBMARINE</span>
-                        <span class="song-duration">3:56</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="4">
-                        <span class="song-number">05</span>
-                        <div class="song-name">
-                            <h3>Apocalypse</h3>
-                            <p>Cigarettes After Sex</p>
-                        </div>
-                        <span class="song-album">CIGARETTES AFTER SEX</span>
-                        <span class="song-duration">4:50</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="5">
-                        <span class="song-number">06</span>
-                        <div class="song-name">
-                            <h3>Pretty Girl</h3>
-                            <p>Clairo</p>
-                        </div>
-                        <span class="song-album">DIARY 001</span>
-                        <span class="song-duration">2:28</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="6">
-                        <span class="song-number">07</span>
-                        <div class="song-name">
-                            <h3>Space Song</h3>
-                            <p>Beach House</p>
-                        </div>
-                        <span class="song-album">DEPRESSION CHERRY</span>
-                        <span class="song-duration">5:20</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="7">
-                        <span class="song-number">08</span>
-                        <div class="song-name">
-                            <h3>Lovers Rock</h3>
-                            <p>TV Girl</p>
-                        </div>
-                        <span class="song-album">FRENCH EXIT</span>
-                        <span class="song-duration">3:33</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="8">
-                        <span class="song-number">09</span>
-                        <div class="song-name">
-                            <h3>Moon Song</h3>
-                            <p>Phoebe Bridgers</p>
-                        </div>
-                        <span class="song-album">PUNISHER</span>
-                        <span class="song-duration">4:37</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="9">
-                        <span class="song-number">10</span>
-                        <div class="song-name">
-                            <h3>Somebody Else</h3>
-                            <p>The 1975</p>
-                        </div>
-                        <span class="song-album">I LIKE IT WHEN YOU SLEEP</span>
-                        <span class="song-duration">5:47</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="10">
-                        <span class="song-number">11</span>
-                        <div class="song-name">
-                            <h3>Glue Song</h3>
-                            <p>beabadoobee</p>
-                        </div>
-                        <span class="song-album">GLUE SONG</span>
-                        <span class="song-duration">2:15</span>
-                        <button class="song-play">▶</button>
-                    </div>
-
-                    <div class="song-row" data-index="11">
-                        <span class="song-number">12</span>
-                        <div class="song-name">
-                            <h3>Nothing's Gonna Hurt You Baby</h3>
-                            <p>Cigarettes After Sex</p>
-                        </div>
-                        <span class="song-album">I.</span>
-                        <span class="song-duration">4:46</span>
                         <button class="song-play">▶</button>
                     </div>
 
@@ -316,12 +193,13 @@
     <script src="playlist.js"></script>
 
 </body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js"
+    integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="js/script.js"></script>
+
 </html>
 
 
 
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.22.0/axios.js"
-    integrity="sha512-QjivkiIPD8lUX4RbfZ/G7JDwBk9JrgFuicc6fBiOaR7z0zX0HBy3jC/pWmfkeUoyUjno47h50vx+G0ou3rIlvg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="js/script.js"></script>
