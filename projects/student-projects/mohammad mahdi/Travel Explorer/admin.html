@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer | Admin Panel</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+<body>
+    <header class="admin-header">
+        <a class="brand" href="index.html">Travel <span>Explorer</span></a>
+        <div class="header-actions">
+            <span class="admin-label">ADMIN DASHBOARD</span>
+            <a class="back-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> View Website</a>
+            <button class="back-link logout-link" id="logoutBtn" type="button">Logout</button>
+        </div>
+    </header>
+
+    <main class="admin-container">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CONTENT MANAGEMENT</p>
+                <h1>Destination Manager</h1>
+                <p>Add, edit and remove travel destinations shown on your homepage.</p>
+            </div>
+            <div class="stats-card">
+                <span>Total destinations</span>
+                <strong id="totalCount">0</strong>
+            </div>
+        </section>
+
+        <section class="panel form-panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">DESTINATION DETAILS</p>
+                    <h2 id="formTitle">Add a new destination</h2>
+                </div>
+                <span class="status-pill">JSON SERVER DATABASE</span>
+            </div>
+
+            <form id="destinationForm">
+                <input type="hidden" id="editId">
+
+                <div class="form-grid">
+                    <label>City name *
+                        <input id="city" type="text" placeholder="e.g. Rome" required maxlength="60">
+                    </label>
+
+                    <label>Country *
+                        <input id="country" type="text" placeholder="e.g. Italy" required maxlength="60">
+                    </label>
+
+                    <label>Continent *
+                        <select id="continent" required>
+                            <option value="">Select continent</option>
+                            <option>Europe</option>
+                            <option>Asia</option>
+                            <option>America</option>
+                            <option>Africa</option>
+                            <option>Oceania</option>
+                        </select>
+                    </label>
+
+                    <label>Estimated price
+                        <input id="price" type="text" placeholder="e.g. $1,200" maxlength="30">
+                    </label>
+
+                    <label>Population
+                        <input id="population" type="text" placeholder="e.g. 2.8M" maxlength="30">
+                    </label>
+
+                    <label>Language
+                        <input id="language" type="text" placeholder="e.g. Italian" maxlength="50">
+                    </label>
+
+                    <label>Best season
+                        <input id="bestseason" type="text" placeholder="e.g. Apr-Jun" maxlength="40">
+                    </label>
+
+                    <label class="full-width">Image URL *
+                        <input id="image" type="url" placeholder="https://example.com/rome.jpg" required>
+                        <small>Only a direct image URL starting with https:// or http:// is accepted. File uploads and local paths are not supported.</small>
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button class="primary-btn" id="saveBtn" type="submit"><i class="fa-solid fa-plus"></i> Add destination</button>
+                    <button class="secondary-btn hidden" id="cancelEdit" type="button">Cancel edit</button>
+                    <span id="formMessage" role="status"></span>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel list-panel">
+            <div class="panel-heading list-heading">
+                <div>
+                    <p class="eyebrow">YOUR CONTENT</p>
+                    <h2>All destinations</h2>
+                </div>
+                <input id="adminSearch" class="search-input" type="search" placeholder="Search destinations...">
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Country</th>
+                            <th>Continent</th>
+                            <th>Price</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="destinationRows"></tbody>
+                </table>
+            </div>
+            <p class="empty-message hidden" id="emptyMessage">No destinations found.</p>
+        </section>
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

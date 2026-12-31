@@ -1,0 +1,147 @@
+{
+  "games": [
+    {
+      "title": "Cyberpunk 2077",
+      "genre": "RPG",
+      "year": 2020,
+      "rating": 8.9,
+      "featured": 1,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "image": "https://farsisaz.com/wp-content/uploads/2024/07/%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%D9%BE%D8%A7%D9%86%DA%A9-2077.jpg",
+      "tag": "OPEN WORLD",
+      "developer": "CD Projekt Red",
+      "mode": "Single-player",
+      "description": "Step into Night City, a vast metropolis obsessed with power, glamour, and body modification. Shape your story as a mercenary and discover a world full of choices.",
+      "id": 1
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "genre": "Adventure",
+      "year": 2018,
+      "rating": 9.7,
+      "featured": 2,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "image": "https://farsisaz.com/wp-content/uploads/2026/07/Red-Dead-Redemption-2.jpeg",
+      "tag": "EDITOR'S PICK",
+      "developer": "Rockstar Games",
+      "mode": "Single-player",
+      "description": "An epic tale of life in America's unforgiving heartland. Explore a richly detailed open world and follow a memorable story of loyalty and survival.",
+      "id": 2
+    },
+    {
+      "title": "God of War Ragnarök",
+      "genre": "Action",
+      "year": 2022,
+      "rating": 9.4,
+      "featured": 4,
+      "platforms": [
+        "PC",
+        "PlayStation"
+      ],
+      "image": "https://farsisaz.com/wp-content/uploads/2024/09/God-of-War-Ragnarok.jpg",
+      "tag": "STORY RICH",
+      "developer": "Santa Monica Studio",
+      "mode": "Single-player",
+      "description": "Join Kratos and Atreus on a mythic journey as they face difficult choices and powerful forces across the Nine Realms.",
+      "id": 4
+    },
+    {
+      "title": "Forza Horizon 5",
+      "genre": "Racing",
+      "year": 2021,
+      "rating": 9.1,
+      "featured": 5,
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "image": "https://par30games.net/wp-content/uploads/2021/11/Forza-Horizon-5-9-700x1024.jpg",
+      "tag": "RACING",
+      "developer": "Playground Games",
+      "mode": "Single-player / Online",
+      "description": "Explore the vibrant landscapes of Mexico in a constantly evolving open-world driving adventure.",
+      "id": 5
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt",
+      "genre": "RPG",
+      "year": 2015,
+      "rating": 9.6,
+      "featured": 6,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "image": "https://farsisaz.com/wp-content/uploads/2026/09/The-Witcher-3-Wild-Hunt-%E2%80%93-Remastered.jpeg",
+      "tag": "CLASSIC",
+      "developer": "CD Projekt Red",
+      "mode": "Single-player",
+      "description": "Become Geralt of Rivia, a monster hunter searching for a child of prophecy in a vast world shaped by difficult decisions.",
+      "id": 6
+    },
+    {
+      "title": "Minecraft",
+      "genre": "Sandbox",
+      "year": 2011,
+      "rating": 9.2,
+      "featured": 7,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "image": "https://www.pixelarts.ir/wp-content/uploads/2026/11/minecraft-cover.jpg",
+      "tag": "CREATIVE",
+      "developer": "Mojang Studios",
+      "mode": "Single-player / Multiplayer",
+      "description": "Build, explore, and create in a world made of blocks. Your imagination is the only limit.",
+      "id": 7
+    },
+    {
+      "title": "Resident Evil 4",
+      "genre": "Horror",
+      "year": 2023,
+      "rating": 9,
+      "featured": 9,
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "image": "https://cdn02.onlinecdn.net/1cdn3gameup2/games/medias/ResidentEvil4/Picture.webp?t=1735051268",
+      "tag": "SURVIVAL HORROR",
+      "developer": "Capcom",
+      "mode": "Single-player",
+      "description": "A reimagining of a survival horror classic. Follow Leon Kennedy on a dangerous rescue mission.",
+      "id": 9
+    },
+    {
+      "title": "Grand Theft Auto VI",
+      "genre": "Action / Adventure",
+      "year": 2026,
+      "rating": 9.3,
+      "featured": 10,
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "image": "https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg",
+      "tag": "OPEN WORLD",
+      "developer": "Rockstar Games",
+      "mode": "Single-player",
+      "description": "Follow Jason and Lucia through Vice City and the state of Leonida as an easy score pulls them into a criminal conspiracy.",
+      "id": 10
+    }
+  ]
+}

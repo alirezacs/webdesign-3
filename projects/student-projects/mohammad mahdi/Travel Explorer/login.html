@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Travel Explorer</title>
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+
+<body>
+    <main class="auth-card"><a class="brand" href="index.html">Travel <span>Explorer</span></a>
+        <p class="eyebrow">ADMIN ACCESS</p>
+        <h1>Login</h1>
+        <p class="description">Sign in to manage the destinations on your website.</p>
+        <form class="auth-form" id="loginForm"><label>Username<input id="username" type="text" required
+                    autocomplete="username"></label><label>Email<input id="email" type="email" required
+                    autocomplete="email"></label><label>Password<input id="password" type="password" required
+                    autocomplete="current-password"></label><button class="auth-btn" type="submit">Login</button>
+            <p class="auth-message" id="message" role="status"></p>
+        </form>
+        <p class="auth-bottom">Don't have an admin account? <a href="register.html">Register</a></p><a class="home-link"
+            href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to website</a>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiaomi Global</title>
+<link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="node_modules/misans/lib/Latin/MiSansLatin-Regular.min.css">
+    <link rel="stylesheet" href="node_modules/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="logo" href="#" aria-label="Xiaomi home"><img src="img/favicon.png" alt=""><i class="fa-solid fa-house logo-home" aria-hidden="true"></i></a>
+
+        <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Open menu" aria-expanded="false">☰</button>
+
+        <ul class="main-nav" id="mainNav">
+            <li class="mobile-drawer-login"><span class="mobile-account-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span><a href="#support">Account support</a><button class="mobile-drawer-close" id="mobileMenuClose" type="button" aria-label="Close menu">×</button></li>
+            <li class="nav-item" id="menu1">
+                <a href="#mobile">Mobile</a>
+                <div class="mega-menu" id="mega-menu">
+                    <div class="menu-categories">
+                        <div class="menu-category-group">
+                            <button class="menu-category-title active" type="button" data-category="xiaomi">Phones
+                                <span>⌃</span></button>
+                            <button class="menu-category-link active" type="button" data-category="xiaomi">Xiaomi
+                                Series</button>
+                            <button class="menu-category-link" type="button" data-category="redmi">REDMI Series</button>
+                            <button class="menu-category-link" type="button" data-category="poco">POCO Phones</button>
+                        </div>
+                        <div class="menu-category-group tablets-group">
+                            <button class="menu-category-title" type="button" data-category="tablets">Tablets
+                                <span>⌄</span></button>
+                        </div>
+                    </div>
+                    <div class="menu-products-area">
+                        <div class="menu-products" id="menuProducts">
+                            <a class="menu-product-card" href="#mobile"><span class="new-label">New</span><img
+                                    src="img/p1.webp" alt="Xiaomi 18 Pro Max">
+                                <p>Xiaomi 18 Pro Max</p>
+                            </a>
+                            <a class="menu-product-card" href="#mobile"><span class="new-label">New</span><img
+                                    src="img/p2.webp" alt="Xiaomi 18 Pro">
+                                <p>Xiaomi 18 Pro</p>
+                            </a>
+                            <a class="menu-product-card" href="#mobile"><img src="img/p3.webp" alt="Xiaomi 17T Pro">
+                                <p>Xiaomi 17T Pro</p>
+                            </a>
+                            <a class="menu-product-card" href="#mobile"><img src="img/p4.webp" alt="Xiaomi 17T">
+                                <p>Xiaomi 17T</p>
+                            </a>
+                            <a class="menu-product-card" href="#mobile"><img src="img/p5.webp" alt="Xiaomi 17 Ultra">
+                                <p>Xiaomi 17 Ultra</p>
+                            </a>
+                        </div>
+                        <div class="menu-bottom-links"><a href="#mobile"><i class="fa-solid fa-plug" aria-hidden="true"></i> Accessories</a><a href="#mobile"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i> <span
+                                    id="allSeriesLabel">All Xiaomi Series</span></a></div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="nav-item" id="menu2">
+                <a href="#wearables">Wearables</a>
+                <div class="mega-menu" id="wearables-menu">
+                    <div class="menu-categories">
+                        <button class="wearable-category active" type="button" data-wearable="watches">Smart Watches</button>
+                        <button class="wearable-category" type="button" data-wearable="bands">Smart Bands</button>
+                        <button class="wearable-category" type="button" data-wearable="earphones">TWS Earphones</button>
+                        <button class="wearable-category" type="button" data-wearable="glasses">Smart Glasses</button>
+                    </div>
+                    <div class="wearable-products" id="wearableProducts">
+                        <a class="product-card" href="#wearables"><span class="new-label">New</span><img src="img/f5b6285b7fa2c03b54fb5e2b525e1824.webp" alt="Xiaomi Watch S5 41mm"><p>Xiaomi Watch S5 41mm</p></a>
+                        <a class="product-card" href="#wearables"><img src="img/93e327630df9bd89b6e9052c0e69069b.webp" alt="Xiaomi Watch S5 46mm"><p>Xiaomi Watch S5 46mm</p></a>
+                        <a class="product-card" href="#wearables"><img src="img/c54f1f3cc8f6f053b1806f71981fc9ea.webp" alt="REDMI Watch 6"><p>REDMI Watch 6</p></a>
+                        <a class="product-card" href="#wearables"><img src="img/d426e0fe181595015a241ab10a47511a.webp" alt="Xiaomi Watch 5"><p>Xiaomi Watch 5</p></a>
+                        <a class="product-card" href="#wearables"><img src="img/f2ed8dfd0e96721d835ae98dc137308b.webp" alt="Xiaomi Watch S4 41mm"><p>Xiaomi Watch S4 41mm</p></a>
+                    </div>
+                    <div class="menu-bottom-links"><a href="#wearables"><i class="fa-solid fa-plug" aria-hidden="true"></i> Accessories</a><a href="#wearables" id="allWearablesLabel"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i> All Smart Watch</a></div>
+                </div>
+            </li>
+
+            <li class="nav-item simple-nav-item"><a href="#auto">Xiaomi Auto</a></li>
+
+            <li class="nav-item" id="menu3">
+                <a href="#smart-home">Smart Home</a>
+                <ul class="mega-menu text-mega-menu" id="smart-home-menu">
+                    <li class="submenu text-column">
+                        <h3>TVs &amp; HA</h3>
+                        <a href="#smart-home">Washing Machines</a><a href="#smart-home">Refrigerators</a><a
+                            href="#smart-home">Air Conditioners</a><a href="#smart-home">TVs</a><a href="#smart-home">TV
+                            Boxes/TV Sticks</a><a href="#smart-home">Soundbars</a><a href="#smart-home">Projectors</a><a
+                            href="#smart-home">Speakers</a><a href="#smart-home">Microphones</a><a
+                            href="#smart-home">Smart Clocks</a>
+                        <h3 class="second-heading">Kitchen Appliance</h3><a href="#smart-home">Water Dispensers</a><a
+                            href="#smart-home">Blenders</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Environment Appliance</h3>
+                        <a href="#smart-home">Air Purifiers</a><a href="#smart-home">Fans</a><a
+                            href="#smart-home">Heaters</a><a href="#smart-home">Humidifiers</a><a
+                            href="#smart-home">Dehumidifiers</a><a href="#smart-home">Temperature and Humidity
+                            Monitors</a><a href="#smart-home">Environment Appliances Accessories</a>
+                        <h3 class="second-heading">Smart Lightings</h3><a href="#smart-home">Indoor Lightings</a><a
+                            href="#smart-home">Smart Bulbs</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Vacuum Cleaners</h3><a href="#smart-home">Robot Vacuums</a><a href="#smart-home">Stick
+                            Vacuums</a><a href="#smart-home">Wet-Dry Vacuums</a><a href="#smart-home">Handheld
+                            Vacuums</a><a href="#smart-home">Vacuum Cleaners Accessories</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Cooking Appliances</h3><a href="#smart-home">Kettles</a><a href="#smart-home">Air
+                            Fryers</a><a href="#smart-home">Cooking Robots</a><a href="#smart-home">Induction
+                            Cookers</a><a href="#smart-home">Rice Cookers</a><a href="#smart-home">Electrical
+                            Cookers</a><a href="#smart-home">Microwave Oven</a><a href="#smart-home">Toaster</a><a
+                            href="#smart-home">Coffee Machine</a><a href="#smart-home">Cooking Appliances
+                            Accessories</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Home Security</h3><a href="#smart-home">Security Cameras</a><a href="#smart-home">Smart
+                            Doorbells</a><a href="#smart-home">Smart Door Locks</a><a href="#smart-home">Smart Sensors
+                            &amp; Hubs</a><a href="#smart-home">Smart Plugs</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="nav-item" id="menu4">
+                <a href="#lifestyle">Lifestyle</a>
+                <ul class="mega-menu text-mega-menu" id="lifestyle-menu">
+                    <li class="submenu text-column">
+                        <h3>Outdoors</h3><a href="#lifestyle">Model Cars</a><a href="#lifestyle">Scooters</a><a
+                            href="#lifestyle">Air Compressors</a><a href="#lifestyle">Camping Lantern</a><a
+                            href="#lifestyle">Luggages</a><a href="#lifestyle">Bags</a><a href="#lifestyle">Glasses</a>
+                        <h3 class="second-heading">Chargings</h3><a href="#lifestyle">Power Banks</a><a
+                            href="#lifestyle">Power Adapters</a><a href="#lifestyle">Wireless Chargings</a><a
+                            href="#lifestyle">Cables</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Office</h3><a href="#lifestyle">Ink Pens</a><a href="#lifestyle">Keyboards and Mouse</a><a
+                            href="#lifestyle">Writing Tablets</a><a href="#lifestyle">Photo Printers</a><a
+                            href="#lifestyle">Wi-Fi Range Extenders</a><a href="#lifestyle">Routers</a><a
+                            href="#lifestyle">Monitors</a><a href="#lifestyle">Power Strips</a><a
+                            href="#lifestyle">Flash Drives</a><a href="#lifestyle">Batteries</a><a
+                            href="#lifestyle">Offices Accessories</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Health &amp; Fitness</h3><a href="#lifestyle">Scales</a><a href="#lifestyle">Massage
+                            Guns</a><a href="#lifestyle">Water Bottles</a><a href="#lifestyle">Pets Care</a><a
+                            href="#lifestyle">Clothing Care</a><a href="#lifestyle">Soap Dispensers</a><a
+                            href="#lifestyle">Health &amp; Fitness Accessories</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Personal Care</h3><a href="#lifestyle">Oral Care</a><a href="#lifestyle">Hair Clippers</a><a
+                            href="#lifestyle">Electric Shavers</a><a href="#lifestyle">Hair Dryers</a><a
+                            href="#lifestyle">Hair Straightener Brushes</a><a href="#lifestyle">Personal Care
+                            Accessories</a>
+                    </li>
+                    <li class="submenu text-column">
+                        <h3>Tools</h3><a href="#lifestyle">Pressure Washers</a><a href="#lifestyle">Laser Measures</a><a
+                            href="#lifestyle">Screwdrivers</a><a href="#lifestyle">Flashlights</a><a
+                            href="#lifestyle">Cordless Drills</a><a href="#lifestyle">Selfie Sticks</a>
+                    </li>
+                </ul>
+            </li>
+            <li class="mobile-drawer-footer">
+                <a href="#about">About Us</a>
+                <a href="#support">Support</a>
+                <a href="#community">Community</a>
+                <div class="mobile-drawer-accordions">
+                    <a href="#support">SUPPORT <span>＋</span></a>
+                    <a href="#about">ABOUT US <span>＋</span></a>
+                    <a href="#community">XIAOMI PROJECTS <span>＋</span></a>
+                </div>
+            </li>
+        </ul>
+
+        <nav class="right-nav">
+            <a href="#about">About Us</a>
+            <a href="#support">Support</a>
+            <a href="#community">Community</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="searchButton" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+            <a class="icon-button account-link" href="#support" aria-label="Account support">
+                <i class="fa-regular fa-user" aria-hidden="true"></i>
+            </a>
+        </div>
+        <section class="search-panel" id="searchPanel" aria-hidden="true">
+            <form class="search-form" role="search">
+                <i class="fa-solid fa-magnifying-glass search-panel-icon" aria-hidden="true"></i>
+                <input type="search" placeholder=" " aria-label="Search Xiaomi">
+                <button type="button" id="closeSearch" aria-label="Close search">×</button>
+            </form>
+            <div class="quick-links">
+                <h2>Quick Links</h2>
+                <div class="quick-links-list">
+                    <a href="#mobile">Xiaomi Phones</a>
+                    <a href="#wearables">Wearables</a>
+                    <a href="#smart-home">Smart Home</a>
+                    <a href="#support">Support</a>
+                </div>
+            </div>
+            <div class="search-results" id="searchResults" aria-live="polite"></div>
+        </section>
+    </header>
+
+    <main>
+        <section class="hero-phone" id="mobile">
+            <div class="hero-heading">
+                <h1><span class="xiaomi-word">xiaomi</span> 18 Pro Max</h1>
+                <p class="leica"><b>CO-ENGINEERED WITH</b> <span>Leica</span></p>
+                <h2>Back for more</h2>
+                <a class="learn-link" href="#phone-details">Learn more <span>›</span></a>
+            </div>
+            <picture class="hero-picture"><source media="(max-width: 760px)" srcset="img/mobile-hero.jpg"><img src="img/hero-phones.jpg" alt="Three Xiaomi 18 Pro Max phones"></picture>
+        </section>
+
+        <section class="auto-hero" id="auto">
+            <div class="auto-copy">
+                <h2>Xiaomi Auto</h2>
+                <p>To build high-quality smart electrified vehicles that bring seamless intelligent living</p>
+                <p>to users worldwide</p>
+                <a class="learn-link" href="#auto">Learn more <span>›</span></a>
+            </div>
+            <img src="img/xiaomi-auto.jpg" alt="Blue Xiaomi electric car">
+        </section>
+
+        <section class="product-feature" id="phone-details">
+            <div class="feature-heading">
+                <h2>Xiaomi 17 Ultra</h2>
+                <div class="feature-leica-mark" aria-label="Co-engineered with Leica">
+                    <span class="feature-leica-caption">CO-ENGINEERED WITH</span>
+                    <span class="feature-leica-logo">Leica</span>
+                </div>
+                <p>Essential Leica Imagery</p>
+                <a class="learn-link" href="#mobile">Learn more <span>›</span></a>
+            </div>
+            <div class="product-slider" data-slider>
+                <button class="slider-arrow previous" aria-label="Previous image">‹</button>
+                <div class="slider-window swiper">
+                    <div class="slider-track swiper-wrapper">
+                        <picture class="swiper-slide" data-title="Xiaomi 17T Pro" data-subtitle="The Telephoto Master" data-leica="true">
+                            <source media="(max-width: 760px)" srcset="img/mobile-phone-detail-2.jpg">
+                            <img src="img/xiaomi-17-ultra-colors.jpg" alt="Xiaomi 17T Pro phones in blue and pink">
+                        </picture>
+                        <picture class="swiper-slide" data-title="Xiaomi 17 Ultra" data-subtitle="Essential Leica Imagery" data-leica="true">
+                            <source media="(max-width: 760px)" srcset="img/xiaomi-17-ultra-detail.jpg">
+                            <img src="img/xiaomi-17-ultra-detail.jpg" alt="Xiaomi 17 Ultra camera close-up">
+                        </picture>
+                        <picture class="swiper-slide" data-title="LEICA LEITZPHONE" data-subtitle="powered by Xiaomi"><source media="(max-width: 760px)" srcset="img/mobile-phone-detail-3.jpg"><img src="img/leitzphone.jpg" alt="Leitzphone held in hands"></picture>
+                    </div>
+                </div>
+                <button class="slider-arrow next" aria-label="Next image">›</button>
+                <div class="slider-dots swiper-pagination"></div><button class="slider-pause" type="button"
+                    aria-label="Pause slideshow" aria-pressed="false">II</button>
+            </div>
+        </section>
+
+        <section class="product-feature" id="wearables">
+            <div class="feature-heading">
+                <h2>Xiaomi Watch S5</h2>
+                <p>Wear your style, live with ease</p>
+                <a class="learn-link" href="#wearables">Learn more <span>›</span></a>
+            </div>
+            <div class="product-slider" data-slider>
+                <button class="slider-arrow previous" aria-label="Previous image">‹</button>
+                <div class="slider-window swiper">
+                    <div class="slider-track swiper-wrapper">
+                        <img class="swiper-slide" src="img/watch-s5.jpg" alt="Xiaomi Watch S5"
+                            data-title="Xiaomi Watch S5" data-subtitle="Wear your style, live with ease">
+                        <img class="swiper-slide" src="img/smart-band-11.jpg" alt="Xiaomi Smart Band 11"
+                            data-title="Xiaomi Smart Band 11" data-subtitle="Stay fit, stay sleek">
+                        <img class="swiper-slide" src="img/earbuds.jpg" alt="Xiaomi earbuds"
+                            data-title="Xiaomi Open Clip" data-subtitle="Clip into style, tune into sound">
+                    </div>
+                </div>
+                <button class="slider-arrow next" aria-label="Next image">›</button>
+                <div class="slider-dots swiper-pagination"></div><button class="slider-pause" type="button"
+                    aria-label="Pause slideshow" aria-pressed="false">II</button>
+            </div>
+        </section>
+
+        <section class="product-feature" id="smart-home">
+            <div class="feature-heading">
+                <h2>Xiaomi Electric Scooter 6 Ultra</h2>
+                <p>Go beyond, live ultra</p>
+                <a class="learn-link" href="#lifestyle">Learn more <span>›</span></a>
+            </div>
+            <div class="product-slider" data-slider>
+                <button class="slider-arrow previous" aria-label="Previous image">‹</button>
+                <div class="slider-window swiper">
+                    <div class="slider-track swiper-wrapper">
+                        <img class="swiper-slide" src="img/scooter.jpg" alt="Xiaomi Electric Scooter 6 Ultra"
+                            data-title="Xiaomi Electric Scooter 6 Ultra" data-subtitle="Go beyond, live ultra">
+                        <img class="swiper-slide" src="img/phone-product.jpg" alt="Mijia Tri-Drum Washer Dryer Pro"
+                            data-title="Mijia Tri-Drum Washer Dryer Pro 12kg" data-subtitle="Easy sorting, better care">
+                        <img class="swiper-slide" src="img/refrigerator.webp" alt="Mijia Refrigerator Pro Multi-Door"
+                            data-title="Mijia Refrigerator Pro Multi-Door 546L" data-subtitle="Designed for smart, crafted for ice">
+                        <img class="swiper-slide" src="img/projector.jpg" alt="Mijia Air Conditioner GentleAir"
+                            data-title="Mijia Air Conditioner GentleAir 3.5 kW" data-subtitle="">
+                        <img class="swiper-slide" src="img/smart-device.jpg" alt="Xiaomi Robot Vacuum 6 Max"
+                            data-title="Xiaomi Robot Vacuum 6 Max" data-subtitle="Clean beyond limits">
+                    </div>
+                </div>
+                <button class="slider-arrow next" aria-label="Next image">›</button>
+                <div class="slider-dots swiper-pagination"></div>
+                <button class="slider-pause" type="button" aria-label="Pause slideshow" aria-pressed="false">II</button>
+            </div>
+        </section>
+
+        <section class="campaign-slider swiper" data-campaign>
+            <div class="campaign-track swiper-wrapper">
+                <article class="campaign-slide swiper-slide">
+                    <img src="img/global-imaging.jpg" alt="Global Imaging Strategic Cooperation">
+                    <div class="campaign-copy">
+                        <h2>Global Imaging<br>Strategic Cooperation</h2>
+                        <p>From moments to memories</p>
+                        <div class="partner-marks"><span class="mini-mi"><img src="img/favicon.png"
+                                    alt="logo"></span><span class="leica-mark">Leica</span>
+                        </div>
+                        <a href="#community">Learn more <span>›</span></a>
+                    </div>
+                </article>
+                <article class="campaign-slide swiper-slide hyperos-campaign">
+                    <img src="img/hyperos4-banner.jpg" alt="Xiaomi HyperOS 4 with its number 4 and blue light-trail background">
+                </article>
+                <article class="campaign-slide swiper-slide">
+                    <img src="img/auto-city.jpg" alt="Xiaomi electric mobility campaign">
+                    <div class="campaign-copy2">
+                        <h2>
+                            <span class="campaign-desktop-title">Human x Car x Home</span>
+                            <span class="campaign-mobile-title">Human<br>Car<br>Home</span>
+                        </h2>
+                        <p>All your needs in one smart ecosystem</p>
+                        <a href="#auto">Learn more <span>›</span></a>
+                    </div>
+                </article>
+            </div>
+            <button class="campaign-arrow campaign-prev" aria-label="Previous campaign">‹</button>
+            <button class="campaign-arrow campaign-next" aria-label="Next campaign">›</button>
+            <div class="campaign-dots swiper-pagination"></div><button class="campaign-pause slider-pause" type="button"
+                aria-label="Pause slideshow" aria-pressed="false">II</button>
+        </section>
+
+        <section class="imagery-banner" id="lifestyle">
+            <img src="img/imagery-awards.jpg" alt="Xiaomi Imagery Global Awards">
+            <div class="imagery-copy">
+                <h2><span class="imagery-xiaomi">XIAOMI</span><span class="imagery-word">IMAGERY</span><i class="imagery-mark" aria-hidden="true"></i></h2>
+                <p>Global Awards Curated with Leica</p>
+                <a href="#community">Learn more <span>›</span></a>
+            </div>
+        </section>
+
+        <section class="support-section" id="support">
+            <h2>Xiaomi Support</h2>
+            <div class="support-grid">
+                <a class="support-item" href="#support">
+                    <svg viewBox="0 0 64 64">
+                        <path d="M12 35v-7a20 20 0 0 1 40 0v7"></path>
+                        <rect x="8" y="32" width="11" height="18" rx="5"></rect>
+                        <rect x="45" y="32" width="11" height="18" rx="5"></rect>
+                        <path d="M51 50c-2 7-8 10-17 10"></path>
+                    </svg>
+                    <h3>Customer Support</h3>
+                    <p>Contact us via live-chat, email,<br>and phone call</p>
+                </a>
+                <a class="support-item" href="#support">
+                    <svg viewBox="0 0 64 64">
+                        <path d="M32 5 53 14v16c0 14-8 23-21 29C19 53 11 44 11 30V14L32 5Z"></path>
+                        <path d="m22 31 7 7 14-16"></path>
+                    </svg>
+                    <h3>Warranty</h3>
+                    <p>Local warranty policy protection<br>is provided</p>
+                </a>
+                <a class="support-item" href="#support">
+                    <svg viewBox="0 0 64 64">
+                        <path d="m32 7 23 11-23 11L9 18 32 7Z"></path>
+                        <path d="m9 31 23 11 23-11M9 44l23 11 23-11"></path>
+                    </svg>
+                    <h3>User Guides</h3>
+                    <p>Find and download your Xiaomi<br>product user guide</p>
+                </a>
+                <a class="support-item" href="#support">
+                    <svg viewBox="0 0 64 64">
+                        <circle cx="26" cy="26" r="18"></circle>
+                        <path d="m39 39 15 15M21 22c1-7 12-7 13 0 1 5-7 7-7 12"></path>
+                        <circle cx="27" cy="41" r="1.5" class="dot"></circle>
+                    </svg>
+                    <h3>FAQ</h3>
+                    <p>Search for help about Xiaomi</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="about">
+        <div class="footer-columns">
+            <div class="footer-column">
+                <h3>SUPPORT</h3>
+                <a href="#support">Contact us</a><a href="#support">User Guide</a><a href="#support">Warranty</a>
+                <a href="#support">International Warranty</a><a href="#support">EU Declaration of Conformity</a>
+                <a href="#support">Scooter Safety Notice</a><a href="#support">Product Recall Notice</a>
+                <a href="#support">Android Enterprise Recommended</a><a href="#support">Digital Services Act</a><a
+                    href="#support">Data Act</a>
+            </div>
+            <div class="footer-column">
+                <h3>ABOUT US</h3>
+                <a href="#about">Xiaomi</a><a href="#about">Leadership Team</a><a href="#about">Newsroom</a>
+                <a href="#about">POCO Brand</a><a href="#about">Privacy Policy</a><a href="#about">User Agreement</a>
+                <a href="#about">Integrity &amp; Compliance</a><a href="#about">Investor Relations</a>
+                <a href="#about">ESG and Sustainability</a><a href="#about">Trust Center</a>
+                <a href="#about">Xiaomi Accessibility</a><a href="#about">Xiaomi HyperOS</a>
+                <a href="#about">Xiaomi Accessibility Conformance Report</a>
+            </div>
+            <div class="footer-column">
+                <h3>XIAOMI PROJECTS</h3>
+                <a href="#community">Xiaomi Imagery Awards 2026</a>
+            </div>
+            <div class="footer-social" id="community">
+                <h3>Follow Xiaomi</h3>
+                <div class="social-links">
+                    <a href="#community" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    <a href="#community" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#community" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#community" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                    <a href="#community" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                </div>
+                <h3 class="newsletter-title">Enter your email address to subscribe to our newsletters</h3>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter email address" required>
+                    <button type="submit" aria-label="Subscribe">›</button>
+                </form>
+                <p class="form-message" id="formMessage"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2010 - 2026 Xiaomi. All Rights Reserved</p>
+            <a href="#about">Cookie Policy</a><span>|</span><a href="#about">Sitemap</a>
+            <a class="language" href="#about">Global / English <span>◎</span></a>
+        </div>
+    </footer>
+    <script src="node_modules/swiper/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

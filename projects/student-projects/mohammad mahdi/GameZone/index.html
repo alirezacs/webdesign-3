@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e17">
+  <meta name="description" content="GameZone — discover, track, and organize your next favorite games.">
+  <title>GameZone — Discover Your Next Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="shortcut icon" href="img/—Pngtree—letter g logo_6872198.png" type="image/x-icon">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GameZone home"><span class="brand-mark">G</span><span>GAME<span class="brand-accent">ZONE</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#discover" data-nav="discover">Discover</a>
+      <a class="nav-link" href="#library" data-nav="library">My Library <span class="nav-count" id="navFavCount">0</span></a>
+      <a class="nav-link" href="#news" data-nav="news">Highlights</a>
+      <a class="nav-link" href="login.html">Admin</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☼</button>
+      <button class="profile-chip" id="profileButton"><span class="profile-avatar">P</span><span>Player</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+        <h1>Find your next<br><span class="gradient-text">great game.</span></h1>
+        <p>Explore hand-picked titles, discover hidden gems, and build a library that’s truly yours.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#catalog">Explore games <span>↗</span></a>
+          <button class="btn btn-ghost" id="surpriseBtn">Surprise me <span>✦</span></button>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statGames">20+</strong><span>Games to explore</span></div>
+          <i></i><div><strong id="statGenres">0</strong><span>Genres</span></div><i></i><div><strong>∞</strong><span>Adventures</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-feature-card">
+          <img src="img/hero-gaming.svg" alt="Gaming setup">
+          <div class="hero-card-shade"></div>
+          <div class="feature-label"><span class="live-dot"></span> EDITOR'S SPOTLIGHT</div>
+          <div class="feature-bottom"><span class="feature-tag">ACTION / ADVENTURE</span><h3>Enter another world.</h3><p>Stories worth getting lost in.</p></div>
+        </div>
+        <div class="floating-badge badge-top"><span>✦</span> Discover something new</div>
+        <div class="floating-badge badge-bottom"><span class="badge-icon">★</span><div><b>Curated for players</b><small>Not just another game list</small></div></div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div class="quick-item"><span class="quick-icon purple">⌕</span><div><b>Discover</b><small>Find games you'll love</small></div></div>
+      <div class="quick-item"><span class="quick-icon blue">▤</span><div><b>Organize</b><small>Build your own library</small></div></div>
+      <div class="quick-item"><span class="quick-icon orange">★</span><div><b>Keep track</b><small>Save your favorites</small></div></div>
+      <div class="quick-item"><span class="quick-icon green">◈</span><div><b>Explore</b><small>Browse every genre</small></div></div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>Explore <span class="gradient-text">games</span></h2><p>Find the perfect game for your next session.</p></div>
+        <div class="view-switch"><button class="view-btn active" id="gridView" aria-label="Grid view">▦</button><button class="view-btn" id="listView" aria-label="List view">☷</button></div>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games, genres, platforms..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filter-row">
+          <select id="genreFilter" aria-label="Filter by genre"><option value="all">All genres</option></select>
+          <select id="platformFilter" aria-label="Filter by platform"><option value="all">All platforms</option><option>PC</option><option>PlayStation</option><option>PlayStation 5</option><option>Xbox</option><option>Xbox Series X|S</option><option>Switch</option></select>
+          <select id="sortFilter" aria-label="Sort games"><option value="featured">Featured</option><option value="rating">Top rated</option><option value="name">Name A–Z</option><option value="year">Newest first</option></select>
+          <button class="clear-btn" id="clearFilters">Reset filters</button>
+        </div>
+      </div>
+      <div class="filter-chips" id="genreChips"></div>
+      <div class="results-line"><span id="resultCount">Showing all games</span><span>Updated collection <b>●</b></span></div>
+      <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No games found</h3><p>Try another title or reset your filters.</p><button class="btn btn-primary" id="emptyReset">Clear filters</button></div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR PERSONAL SPACE</div><h2>My <span class="gradient-text">library</span></h2><p>Your saved games, all in one place.</p></div>
+        <div class="library-total"><strong id="libraryTotal">0</strong><span>Saved games</span></div>
+      </div>
+      <div class="library-panel" id="libraryPanel"><div class="library-empty"><span>♡</span><h3>Your library is waiting</h3><p>Tap the heart on any game to save it here.</p><a href="#catalog" class="text-link">Browse the collection ↗</a></div></div>
+    </section>
+
+    <section class="highlight-section" id="news">
+      <div class="highlight-copy"><div class="eyebrow">PLAYER'S CORNER</div><h2>Make every<br><span class="gradient-text">session count.</span></h2><p>Keep your favorites close, find your next adventure, and make your own gaming collection.</p><a href="#catalog" class="text-link">Find your next game ↗</a></div>
+      <div class="highlight-visual"><img src="img/highlight-gaming.svg" alt="Gaming controller and console"><div class="visual-overlay"><span>GAME ON</span><b>Your world. Your rules.</b></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">G</span><span>GAME<span class="brand-accent">ZONE</span></span></a><p>Built for players. Made for discovery.</p><span>© <span id="year"></span> GameZone. Demo project.</span></footer>
+
+  <div class="modal-backdrop hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="game-modal"><button class="modal-close" id="modalClose" aria-label="Close details">×</button><div id="modalContent"></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

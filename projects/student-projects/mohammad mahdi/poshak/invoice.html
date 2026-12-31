@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>فاکتور سفارش - LUMA</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="Img/images (2).jpg" type="image/x-icon">  
+</head>
+<body>
+
+    <h1> فاکتور سفارشات شما</h1>
+
+    <div class="invoice-section">
+        <table id="invoice-table">
+            <thead>
+                <tr>
+                    <th>نام محصول</th>
+                    <th>تعداد</th>
+                    <th>قیمت واحد</th>
+                    <th>قیمت کل</th>
+                </tr>
+            </thead>
+            <tbody id="invoice-body">
+            </tbody>
+        </table>
+        <div class="total-price" id="total-price">مبلغ کل: 0 تومان</div>
+        
+        <div class="action-buttons">
+            <a href="index.html" class="back-btn">بازگشت به فروشگاه</a>
+            <button class="clear-btn" onclick="clearCart()">پاک کردن فاکتور و سفارش جدید</button>
+        </div>
+    </div>
+
+    <script src="js/invoice.js"></script>
+</body>
+</html>

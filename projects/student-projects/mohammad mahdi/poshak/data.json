@@ -1,0 +1,66 @@
+{
+  "products": [
+    {
+      "id": 2,
+      "name": "تی‌شرت مردانه ساده",
+      "price": 450000,
+      "category": "تی‌شرت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/10b97aa568045f73df2eb6dcdc38f81cc8b430a8_1755038963.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Ch_800%2Cw_800%2Fquality%2Cq_85%2Fformat%2Cwebp",
+      "badge": "پرفروش"
+    },
+    {
+      "id": 3,
+      "name": "شلوار جین مردانه",
+      "price": 1250000,
+      "category": "شلوار",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/40675ddfcc7d3f7ea67eb1bfcff4d41e8545632a_1762760769.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Ch_800%2Cw_800%2Fquality%2Cq_85%2Fformat%2Cwebp",
+      "badge": "جدید"
+    },
+    {
+      "name": "ژیله زنانه مشکی",
+      "price": 1150000,
+      "category": "پوشاک زنانه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3fabff87811eee33fa14449d515384b73b86d949_1693062339.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Ch_800%2Cw_800%2Fquality%2Cq_85%2Fformat%2Cwebp",
+      "badge": "",
+      "id": 4
+    },
+    {
+      "id": 6,
+      "name": "هودی مردانه طرح پاندا",
+      "price": 780000,
+      "category": "سویشرت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/119459304.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Ch_800%2Cw_800%2Fquality%2Cq_85%2Fformat%2Cwebp",
+      "badge": ""
+    },
+    {
+      "name": "پالتو زنانه",
+      "price": 1500000,
+      "category": "زنانه",
+      "image": "https://mantoamin.com/wp-content/uploads/2024/12/andia-ma.jpg",
+      "badge": "جدید",
+      "id": 7
+    },
+    {
+      "name": "لباس زمستانی زنانه",
+      "price": 850000,
+      "category": "زنانه",
+      "image": "https://brandiol.com/wp-content/uploads/2026/10/10/women-winter-clothing-hoodiye.jpg",
+      "badge": "زمستانی",
+      "id": 8
+    }
+  ],
+  "users": [
+    {
+      "name": "mmd",
+      "email": "m@gmail.com",
+      "password": "1234",
+      "id": 1
+    },
+    {
+      "name": "mrt",
+      "email": "m1@gmail.com",
+      "password": "1234",
+      "id": 2
+    }
+  ]
+}

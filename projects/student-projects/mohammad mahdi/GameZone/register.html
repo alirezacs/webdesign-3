@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GameZone — Admin setup</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/auth.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-card">
+        <div class="auth-brand"><span class="auth-mark">G</span> GAME<span class="brand-accent">ZONE</span></div>
+        <h1>Create admin account</h1>
+        <p class="auth-subtitle">Create the one-time administrator account for this local project.</p>
+        <form class="auth-form" id="registerForm"><label>Admin name<input id="name" type="text" maxlength="60"
+                    autocomplete="name" required></label><label>Email address<input id="email" type="email"
+                    autocomplete="username" required></label><label>Password<input id="password" type="password"
+                    minlength="8" autocomplete="new-password" required></label><label>Confirm password<input
+                    id="confirmPassword" type="password" minlength="8" autocomplete="new-password" required></label>
+            <p class="auth-message" id="authMessage" role="alert"></p><button class="btn btn-primary auth-submit"
+                type="submit">Create admin account</button>
+        </form>
+        <p class="auth-foot">Already configured? <a href="login.html">Sign in</a></p><a class="auth-back"
+            href="index.html">← Back to GameZone</a>
+    </main>
+    <script src="js/admin-guard.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

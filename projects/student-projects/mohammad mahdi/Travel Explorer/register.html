@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Register | Travel Explorer</title>
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+
+<body>
+    <main class="auth-card"><a class="brand" href="index.html">Travel <span>Explorer</span></a>
+        <p class="eyebrow">CREATE ADMIN ACCOUNT</p>
+        <h1>Register</h1>
+        <p class="description">Create an account to access the admin panel.</p>
+        <form class="auth-form" id="registerForm"><label>Full name<input id="name" type="text" required maxlength="60"
+                    autocomplete="name"></label><label>Username<input id="username" type="text" required maxlength="40"
+                    autocomplete="username"></label><label>Email<input id="email" type="email" required
+                    autocomplete="email"></label><label>Password<input id="password" type="password" required
+                    minlength="8" autocomplete="new-password"></label><label>Confirm password<input id="confirmPassword"
+                    type="password" required minlength="8" autocomplete="new-password"></label><button class="auth-btn"
+                type="submit">Create account</button>
+            <p class="auth-message" id="message" role="status"></p>
+        </form>
+        <p class="auth-bottom">Already have an account? <a href="login.html">Login</a></p><a class="home-link"
+            href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to website</a>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/register.js"></script>
+</body>
+
+</html>

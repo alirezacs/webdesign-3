@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: radial-gradient(circle at 15% 0%, #172c4c 0, transparent 32%), #0b1120;
+    color: #edf3ff;
+    font-family: Arial, sans-serif
+}
+
+.auth-card {
+    width: min(440px, 100%);
+    padding: 36px;
+    background: #151f31;
+    border: 1px solid #29384f;
+    border-radius: 18px;
+    box-shadow: 0 18px 50px #0004
+}
+
+.brand {
+    display: block;
+    margin-bottom: 28px;
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800
+}
+
+.brand span {
+    color: #60a5fa
+}
+
+.eyebrow {
+    color: #60a5fa;
+    letter-spacing: 2px;
+    font-size: 10px;
+    font-weight: 800
+}
+
+.auth-card h1 {
+    margin: 10px 0;
+    color: #edf3ff;
+    font-size: 29px
+}
+
+.description {
+    margin-bottom: 25px;
+    color: #93a4bd;
+    line-height: 1.6;
+    font-size: 14px
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px
+}
+
+.auth-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #dce7f7;
+    font-size: 13px;
+    font-weight: 700
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 13px 14px;
+    color: white;
+    background: #0d1728;
+    border: 1px solid #30415a;
+    border-radius: 9px;
+    outline: none
+}
+
+.auth-form input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px #3b82f622
+}
+
+.auth-btn {
+    margin-top: 5px;
+    padding: 13px;
+    border: 0;
+    border-radius: 9px;
+    background: #3b82f6;
+    color: white;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.auth-btn:hover {
+    background: #2563eb
+}
+
+.auth-message {
+    min-height: 20px;
+    color: #f87171;
+    font-size: 13px
+}
+
+.auth-bottom {
+    margin-top: 22px;
+    color: #93a4bd;
+    text-align: center;
+    font-size: 13px
+}
+
+.auth-bottom a,
+.home-link {
+    color: #60a5fa;
+    text-decoration: none
+}
+
+.home-link {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    font-size: 13px
+}
+
+@media(max-width:480px) {
+    .auth-card {
+        padding: 26px 20px
+    }
+
+    .admin-header {
+        flex-wrap: wrap;
+        padding: 16px 5%
+    }
+
+    .header-actions {
+        gap: 12px;
+        flex-wrap: wrap
+    }
+}

@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Explorer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="home">
+
+        <nav class="navbar">
+
+            <div class="nav-container">
+
+                <div class="logo">
+                    <h1><i class="fa-solid fa-compass"></i> Travel <span>Explorer</span></h1>
+                </div>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#about">About</a>
+                    <a href="#travel-journal">Travel Journal</a>
+                    <a href="#contact">Contact</a>
+                    <a href="login.html">Admin Login</a>
+                </div>
+
+                <div class="nav-btn">
+
+                    <button class="icon-btn" id="searchBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+                    <button class="icon-btn" id="favoritesBtn" aria-label="Favorites"><i class="fa-regular fa-heart"></i></button>
+
+                    <button class="plan-btn" onclick="document.getElementById('plan-trip').scrollIntoView({behavior:'smooth'})">Plan a Trip</button>
+
+                    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <div class="slider">
+
+            <div class="slides" id="slides">
+
+                <div class="slide active">
+                    <img src="img/paris.jpg" alt="Paris">
+                    <div class="slider-caption">
+                        <h2>Explore The World</h2>
+                        <p>Find your next adventure and<br>
+                            create unforgettable memorise</p>
+                        <button>Discover More <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="img/la.jpg" alt="Los Angeles">
+                    <div class="slider-caption">
+                        <h2>Explore The World</h2>
+                        <p>Find your next adventure and<br>
+                            create unforgettable memorise</p>
+                        <button>Discover More <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="img/tehran.jpg" alt="Tehran">
+                    <div class="slider-caption">
+                        <h2>Explore The World</h2>
+                        <p>Find your next adventure and<br>
+                            create unforgettable memorise</p>
+                        <button>Discover More <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="img/madrid.jpg" alt="Madrid">
+                    <div class="slider-caption">
+                        <h2>Explore The World</h2>
+                        <p>Find your next adventure and<br>
+                            create unforgettable memorise</p>
+                        <button>Discover More <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="slider-control prev" id="prevSlide" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-control next" id="nextSlide" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+
+            <div class="slider-indicators" id="indicators">
+                <button class="active" data-slide="0"></button>
+                <button data-slide="1"></button>
+                <button data-slide="2"></button>
+                <button data-slide="3"></button>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="main">
+
+        <aside class="sidebar">
+
+            <div class="destinations">
+
+                <h6><i class="fa-solid fa-table-cells-large"></i> Categories</h6>
+
+                <button class="category active" id="allCategory" data-category="All">
+                    <span><i class="fa-solid fa-globe"></i> All Destinations</span>
+                    <span class="number" id="allCount">24</span>
+                </button>
+
+                <button class="category" data-category="Europe">
+                    <span><i class="fa-solid fa-earth-europe"></i> Europe</span>
+                    <span class="number" id="europeCount">0</span>
+                </button>
+
+                <button class="category" data-category="Asia">
+                    <span><i class="fa-solid fa-earth-asia"></i> Asia</span>
+                    <span class="number" id="asiaCount">0</span>
+                </button>
+
+                <button class="category" data-category="America">
+                    <span><i class="fa-solid fa-earth-americas"></i> America</span>
+                    <span class="number" id="americaCount">0</span>
+                </button>
+
+                <button class="category" data-category="Africa">
+                    <span><i class="fa-solid fa-earth-africa"></i> Africa</span>
+                    <span class="number" id="africaCount">0</span>
+                </button>
+
+                <button class="category" data-category="Oceania">
+                    <span><i class="fa-solid fa-earth-oceania"></i> Oceania</span>
+                    <span class="number" id="oceaniaCount">0</span>
+                </button>
+
+            </div>
+
+            <div class="side-card">
+
+                <img src="img/moscow.jpg" alt="Travel">
+
+                <div>
+                    <p>Lets make your<br>best trip ever</p>
+                    <a href="#">Plan Your Trip <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <section class="article">
+
+            <section class="section-title" id="destinations">
+
+                <h2>Top Destinations</h2>
+
+                <a href="#">View all <i class="fa-solid fa-arrow-right"></i></a>
+
+            </section>
+
+            <div class="card-menu" id="card-menu">
+
+            </div>
+
+            <section class="section-title">
+
+                <h2>Popular Attraction</h2>
+
+                <a href="#">View all <i class="fa-solid fa-arrow-right"></i></a>
+
+            </section>
+
+            <div class="second-card-menu" id="second-card-menu">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <section class="about-section" id="about">
+        <div class="about-copy">
+            <span class="eyebrow">THE WORLD IS WAITING</span>
+            <h2>More than a trip.<br><span>A story to remember.</span></h2>
+            <p>Find places that inspire you, discover local highlights, and turn your next getaway into a meaningful adventure. Travel starts with a little curiosity.</p>
+            <a class="primary-link" href="#destinations">Find your destination <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="about-photo" role="img" aria-label="Mediterranean coastal town at sunset"></div>
+    </section>
+
+    <section class="journal-section" id="travel-journal">
+        <div class="journal-heading">
+            <div>
+                <span class="eyebrow">IDEAS FOR YOUR NEXT ESCAPE</span>
+                <h2>Travel Journal</h2>
+                <p>Little inspiration for planning a bigger adventure.</p>
+            </div>
+            <a href="#plan-trip">Get inspired <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="journal-grid">
+            <article class="journal-card">
+                <div class="journal-icon"><i class="fa-solid fa-suitcase-rolling"></i></div>
+                <span>SMART PLANNING</span>
+                <h3>Pack light, travel far</h3>
+                <p>A simple packing checklist can make the first day of your journey feel effortless.</p>
+            </article>
+            <article class="journal-card">
+                <div class="journal-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                <span>TRAVEL MOMENTS</span>
+                <h3>Collect moments, not things</h3>
+                <p>Leave room in your itinerary for unexpected streets, local food, and new friends.</p>
+            </article>
+            <article class="journal-card">
+                <div class="journal-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <span>DESTINATION GUIDE</span>
+                <h3>Make every stop count</h3>
+                <p>Choose a few must-see places, then explore the neighborhoods around them.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="plan-section" id="plan-trip">
+        <div>
+            <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h2>Ready to go somewhere new?</h2>
+            <p>Browse the destinations above and save the places you would love to visit.</p>
+        </div>
+        <a class="primary-link" href="#destinations">Explore destinations <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <footer id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+
+                <h2><i class="fa-solid fa-compass"></i> Travel <span>Explorer</span></h2>
+
+                <p>
+                    Explore the world and make unforgettable
+                    memories with our travel guides and tips.
+                </p>
+
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Company</h3>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Support</h3>
+
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Resources</h3>
+
+                <ul>
+                    <li><a href="#">Travel Guides</a></li>
+                    <li><a href="#">Destination Tips</a></li>
+                    <li><a href="#">Travel Insurance</a></li>
+                    <li><a href="#">Hotels</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Subscribe to our newsletter</h3>
+
+                <p>Get the latest travel tips and offers.</p>
+
+                <form class="newsletter-box" id="newsletterForm">
+
+                    <input type="email"
+                        id="emailInput"
+                        placeholder="Enter your email"
+                        required>
+
+                    <button type="submit">Subscribe</button>
+
+                </form>
+
+                <p id="newsletterMessage"></p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Travel Explorer. All rights reserved.
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
