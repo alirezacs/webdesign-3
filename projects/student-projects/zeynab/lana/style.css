@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f6eee8;
+    color: #654c43;
+    font-family: Georgia, serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #f6eee8;
+}
+
+header h2 {
+    font-style: italic;
+}
+
+nav a {
+    color: #654c43;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #bd8585;
+}
+
+.hero {
+    height: 520px;
+    background: linear-gradient(#0003, #0005),
+    url("images/lana-main.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+.hero h3 {
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #f6eee8;
+    color: #654c43;
+    padding: 12px 25px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.bio-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    line-height: 1.9;
+}
+
+.bio-content img {
+    width: 40%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.bio-content h3 {
+    margin-bottom: 15px;
+}
+
+.albums, .gallery {
+    background: #eee1d9;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.album-container, .song-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.album, .song {
+    text-align: center;
+    background: #f8f1ec;
+    padding: 12px;
+}
+
+.album img, .song img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.album h3, .song h3 {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.album button, .quote button {
+    background: #795b50;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.album button:hover, .quote button:hover {
+    background: #b68181;
+}
+
+#album-info {
+    text-align: center;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.quote {
+    text-align: center;
+}
+
+.quote p {
+    font-size: 21px;
+    font-style: italic;
+    margin: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #6b5148;
+    color: #fff5ef;
+    line-height: 2;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .bio-content {
+        flex-direction: column;
+    }
+
+    .bio-content img {
+        width: 100%;
+    }
+
+    .album-container, .song-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container img {
+        height: 200px;
+    }
+}
+
+.instagram {
+    background: #f6eee8;
+    text-align: center;
+}
+
+.insta-small {
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.insta-card {
+    background: #eee1d9;
+    max-width: 430px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+
+.insta-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.insta-info h3 {
+    font-size: 21px;
+}
+
+.insta-info p {
+    margin: 10px 0 18px;
+}
+
+.insta-info a {
+    background: #795b50;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    font-size: 11px;
+    display: inline-block;
+}
+
+.album-details {
+    display: none;
+    background: #f8f1ec;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: left;
+    gap: 25px;
+}
+
+.album-details.active {
+    display: flex;
+}
+
+.album-details img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.album-details h2 {
+    text-align: left;
+    margin: 12px 0;
+}
+
+.album-details p {
+    line-height: 1.8;
+}
+
+.album-details button {
+    cursor: pointer;
+    padding: 8px 15px;
+    background: #795b50;
+    color: white;
+    border: none;
+}
+
+.album-details li {
+    margin: 8px 0 0 20px;
+}
+
+@media (max-width: 600px) {
+    .album-details.active {
+        flex-direction: column;
+    }
+}
