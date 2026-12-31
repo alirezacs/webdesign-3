@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANTA | Beyond Ordinary</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="#" class="logo">VANTA<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </div>
+
+            <button class="cart-btn" id="openCart">
+                ♡ Cart <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">NEW COLLECTION — 2026</p>
+
+                <h1>
+                    DEFINE YOUR
+                    <span>OWN STYLE.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover pieces that speak your language.
+                    Minimal design, timeless details and
+                    everything in between.
+                </p>
+
+                <a href="#shop" class="primary-btn">
+                    Explore Collection <span>↗</span>
+                </a>
+
+                <div class="hero-bottom">
+                    <div>
+                        <strong>250+</strong>
+                        <small>Unique Products</small>
+                    </div>
+
+                    <div>
+                        <strong>12K+</strong>
+                        <small>Happy Customers</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="img/Balmain_Fall-Winter2026_KeyLooks_1__1920x1080.webp"
+                    alt="Fashion collection">
+
+                <div class="floating-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>New arrivals</strong>
+                        <small>Discover what's new</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE MORE</p>
+                    <h2>Shop by category</h2>
+                </div>
+
+                <span>Find your favorites ↗</span>
+            </div>
+
+            <div class="category-list">
+
+                <button class="category-card active" data-category="All">
+                    <span>✦</span>
+                    <p>All Products</p>
+                </button>
+
+                <button class="category-card" data-category="Clothing">
+                    <span>◈</span>
+                    <p>Clothing</p>
+                </button>
+
+                <button class="category-card" data-category="Bags">
+                    <span>◇</span>
+                    <p>Bags</p>
+                </button>
+
+                <button class="category-card" data-category="Shoes">
+                    <span>⌁</span>
+                    <p>Shoes</p>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <span>✧</span>
+                    <p>Accessories</p>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+        <section class="products section" id="shop">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">HANDPICKED FOR YOU</p>
+                    <h2>Trending products<span>.</span></h2>
+                </div>
+
+                <p class="product-count" id="productCount">Showing 8 products</p>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products are generated with JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- PROMO -->
+        <section class="promo" id="about">
+
+            <div>
+                <p class="eyebrow">THE VANTA EXPERIENCE</p>
+                <h2>Less ordinary.<br>More <span>you.</span></h2>
+                <p>Good design is never just about what you wear.</p>
+                <a href="#shop" class="primary-btn">Shop now ↗</a>
+            </div>
+
+            <div class="promo-decoration">V.</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- CART OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- CART SIDEBAR -->
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+            <h2>Your Cart <span id="cartTitleCount">(0)</span></h2>
+            <button id="closeCart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is currently empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Subtotal</span>
+                <strong id="cartTotal">$0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Proceed to checkout ↗
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#" class="logo">VANTA<span>.</span></a>
+
+        <p>Designed for those who dare to be different.</p>
+
+        <span>© 2026 VANTA. All rights reserved.</span>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
