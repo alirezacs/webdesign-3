@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lana Diaries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>The Lana Diaries</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#bio">Biography</a>
+        <a href="#albums">Albums</a>
+        <a href="#songs">Songs</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p>WELCOME TO HER WORLD</p>
+        <h1>Lana Del Rey</h1>
+        <h3>Music, Memories & Melancholy</h3>
+        <a href="#bio" class="btn">Discover Her Story</a>
+    </div>
+</section>
+
+<section class="bio" id="bio">
+    <h2>Her Story</h2>
+    <div class="bio-content">
+        <img src="images/lana-bio.jpg" alt="Lana Del Rey">
+        <div>
+            <h3>Elizabeth Woolridge Grant</h3>
+            <p>
+                Lana Del Rey is an American singer and songwriter
+                known for her cinematic music, nostalgic atmosphere
+                and unique artistic style.
+            </p>
+            <p>
+                She was born on June 21, 1985, in New York City.
+                Her music often explores love, nostalgia, freedom
+                and American culture.
+            </p>
+            <p>
+                With her distinctive voice and storytelling,
+                she has become one of the most recognizable
+                artists of her generation.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="albums" id="albums">
+    <h2>Her Albums</h2>
+    <p class="subtitle">A collection of musical memories</p>
+
+    <div class="album-container">
+
+        <div class="album">
+            <img src="images/born-to-die.jpg" alt="Born To Die">
+            <h3>Born To Die</h3>
+            <p>2012</p>
+            <button onclick="showAlbum('Born To Die')">Explore</button>
+        </div>
+
+        <div class="album">
+            <img src="images/ultraviolence.jpg" alt="Ultraviolence">
+            <h3>Ultraviolence</h3>
+            <p>2014</p>
+            <button onclick="showAlbum('Ultraviolence')">Explore</button>
+        </div>
+
+        <div class="album">
+            <img src="images/nfr.jpg" alt="Norman F Rockwell">
+            <h3>Norman F. Rockwell!</h3>
+            <p>2019</p>
+            <button onclick="showAlbum('Norman F. Rockwell!')">Explore</button>
+        </div>
+
+        <div class="album">
+            <img src="images/did-you-know.jpg" alt="Did You Know">
+            <h3>Did You Know...</h3>
+            <p>2023</p>
+            <button onclick="showAlbum('Did You Know...')">Explore</button>
+        </div>
+
+    </div>
+
+    
+<div id="album-info" class="album-details">
+    <button onclick="closeAlbum()">Close ×</button>
+    <img id="album-cover" src="" alt="Album cover">
+    <div>
+        <p id="album-year"></p>
+        <h2 id="album-title"></h2>
+        <p id="album-description"></p>
+        <h3>Tracklist ♡</h3>
+        <ol id="album-tracks"></ol>
+    </div>
+</div>
+
+</section>
+
+<section class="songs" id="songs">
+    <h2>Popular Songs</h2>
+
+    <div class="song-container">
+        <div class="song">
+            <img src="images/summertime.jpg" alt="Summertime Sadness">
+            <h3>Summertime Sadness</h3>
+            <p>Born To Die · 2012</p>
+        </div>
+
+        <div class="song">
+            <img src="images/video-games.jpg" alt="Video Games">
+            <h3>Video Games</h3>
+            <p>Born To Die · 2012</p>
+        </div>
+
+        <div class="song">
+            <img src="images/west-coast.jpg" alt="West Coast">
+            <h3>West Coast</h3>
+            <p>Ultraviolence · 2014</p>
+        </div>
+
+        <div class="song">
+            <img src="images/young-beautiful.jpg" alt="Young and Beautiful">
+            <h3>Young and Beautiful</h3>
+            <p>The Great Gatsby · 2013</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Little Moments</h2>
+
+    <div class="gallery-container">
+        <img src="images/gallery1.jpg" alt="Lana photo">
+        <img src="images/gallery2.jpg" alt="Lana photo">
+        <img src="images/gallery3.jpg" alt="Lana photo">
+        <img src="images/gallery4.jpg" alt="Lana photo">
+    </div>
+</section>
+
+<section class="quote">
+    <h2>A Little Inspiration</h2>
+    <p id="quote-text">Music is the closest thing to magic.</p>
+    <button onclick="newQuote()">Another Thought ♡</button>
+</section>
+
+<section class="instagram">
+    <p class="insta-small">FOLLOW HER WORLD</p>
+    <h2>Find Lana on Instagram</h2>
+
+    <div class="insta-card">
+        <img src="images/lana-profile.jpg" alt="Lana Del Rey">
+
+        <div class="insta-info">
+            <h3>Lana Del Rey</h3>
+            <p>@honeymoon</p>
+            <a href="https://www.instagram.com/honeymoon/"
+               target="_blank">
+                VISIT INSTAGRAM ♡
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <h2>The Lana Diaries</h2>
+    <p>A fan-made website dedicated to Lana Del Rey.</p>
+    <p>Made with love ♡ 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
