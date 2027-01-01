@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GameZone — Admin login</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/auth.css">
+    <link rel="shortcut icon" href="img/—Pngtree—letter g logo_6872198.png" type="image/x-icon">
+</head>
+
+<body class="auth-page">
+    <main class="auth-card">
+        <div class="auth-brand"><span class="auth-mark">G</span> GAME<span class="brand-accent">ZONE</span></div>
+        <h1>Admin sign in</h1>
+        <p class="auth-subtitle">Sign in to manage the GameZone collection.</p>
+        <form class="auth-form" id="loginForm"><label>Email address<input id="email" type="email"
+                    autocomplete="username" required></label><label>Password<input id="password" type="password"
+                    autocomplete="current-password" minlength="8" required></label>
+            <p class="auth-message" id="authMessage" role="alert"></p><button class="btn btn-primary auth-submit"
+                type="submit">Sign in</button>
+        </form>
+        <p class="auth-foot">First time setting up this local panel? <a href="register.html">Create the admin
+                account</a></p><a class="auth-back" href="index.html">← Back to GameZone</a>
+    </main>
+    <script src="js/admin-guard.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+{
+  "destinations": [
+    {
+      "id": "1",
+      "image": "img/tehran.jpg",
+      "city": "Paris",
+      "country": "France",
+      "continent": "Europe",
+      "price": "$1,200",
+      "population": "2.1M",
+      "language": "French",
+      "bestseason": "Apr-Jun"
+    },
+    {
+      "id": "2",
+      "image": "img/Tokyo.jpg",
+      "city": "Tokyo",
+      "country": "Japan",
+      "continent": "Asia",
+      "price": "$1,450",
+      "population": "9.3M",
+      "language": "Japanese",
+      "bestseason": "Mar-May"
+    },
+    {
+      "id": "3",
+      "image": "img/moscow.jpg",
+      "city": "Dubai",
+      "country": "UAE",
+      "continent": "Asia",
+      "price": "$1,100",
+      "population": "3.3M",
+      "language": "Arabic",
+      "bestseason": "Nov-Mar"
+    },
+    {
+      "id": "4",
+      "image": "img/Tokyo.jpg",
+      "city": "New YOrk",
+      "country": "USA",
+      "continent": "America",
+      "price": "$1,300",
+      "population": "8.4M",
+      "language": "English",
+      "bestseason": "Sep-Nov"
+    },
+    {
+      "id": "5",
+      "image": "img/sydeny.jpg",
+      "city": "Sydeny",
+      "country": "Australia",
+      "continent": "Oceania",
+      "price": "$1,250",
+      "population": "5.2M",
+      "language": "English",
+      "bestseason": "Sep-Nov"
+    },
+    {
+      "id": "6",
+      "image": "img/cape.jpg",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "continent": "Africa",
+      "price": "$980",
+      "population": "4.6M",
+      "language": "Afrikaans",
+      "bestseason": "Dec-Feb"
+    }
+  ],
+  "attractions": [
+    {
+      "id": "1",
+      "img": "tower/eiffile.jpg",
+      "title": "Eiffel Tower",
+      "map": "Paris, France"
+    },
+    {
+      "id": "2",
+      "img": "tower/tokyo.jpg",
+      "title": "Tokyo Tower",
+      "map": "Tokyo, Japan"
+    },
+    {
+      "id": "3",
+      "img": "tower/khalifa.jpg",
+      "title": "Burj Khalifa",
+      "map": "Dubai, UAE"
+    },
+    {
+      "id": "4",
+      "img": "tower/statue.jpg",
+      "title": "Statue of Liberty",
+      "map": "New York, USA"
+    },
+    {
+      "id": "5",
+      "img": "tower/opera.jpg",
+      "title": "Sydeny Opera House",
+      "map": "Sydeny, Australia"
+    },
+    {
+      "id": "6",
+      "img": "tower/table.jpg",
+      "title": "Table Mountain",
+      "map": "Cape Town, South Africa"
+    }
+  ],
+  "users": [
+    {
+      "name": "m",
+      "username": "g123",
+      "email": "g@gmail.com",
+      "password": "1234",
+      "id": "-l2Y1YHq0l0"
+    },
+    {
+      "name": "m",
+      "username": "m123",
+      "email": "m@gmail.com",
+      "password": "1234",
+      "id": "0ZjJgPtonrs"
+    },
+    {
+      "name": "m2",
+      "username": "m3",
+      "email": "go@gmail.com",
+      "password": "bvs 2016",
+      "id": "5JCMX39vAdc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

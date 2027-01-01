@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت‌نام مدیر | LUMA</title>
+    <link rel="shortcut icon" href="Img/images (2).jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <a href="index.html" class="logo">LUMA<span>.</span></a>
+            <div class="auth-heading">
+                <span>CREATE ACCOUNT</span>
+                <h1>ثبت‌نام مدیر</h1>
+                <p>برای دسترسی به پنل مدیریت، حساب بسازید.</p>
+            </div>
+            <form id="register-form" class="auth-form">
+                <label for="register-name">نام کاربری</label>
+                <input id="register-name" type="text" required minlength="3" placeholder="نام کاربری">
+                <label for="register-email">ایمیل</label>
+                <input id="register-email" type="email" required placeholder="example@email.com">
+                <label for="register-password">رمز عبور</label>
+                <input id="register-password" type="password" required minlength="4" placeholder="حداقل ۴ کاراکتر">
+                <button class="auth-submit" type="submit">ثبت‌نام</button>
+            </form>
+            <p id="auth-message" class="auth-message"></p>
+            <p class="auth-switch">قبلاً ثبت‌نام کرده‌اید؟ <a href="login.html">وارد شوید</a></p>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

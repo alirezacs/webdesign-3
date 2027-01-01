@@ -1,0 +1,273 @@
+.admin-main {
+    max-width: 1320px;
+    margin: auto;
+    padding: 64px 24px 90px
+}
+
+.admin-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 24px;
+    margin-bottom: 34px
+}
+
+.admin-heading h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 0 0 12px;
+    letter-spacing: -2px
+}
+
+.admin-heading p {
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.7
+}
+
+.admin-total {
+    display: grid;
+    gap: 5px;
+    text-align: right
+}
+
+.admin-total strong {
+    font-size: 34px
+}
+
+.admin-total span,
+.field-hint,
+.form-note {
+    font-size: 11px;
+    color: var(--muted)
+}
+
+.admin-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 420px) 1fr;
+    gap: 24px;
+    align-items: start
+}
+
+.admin-form,
+.admin-list-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: var(--shadow)
+}
+
+.form-heading,
+.list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px
+}
+
+.form-heading h2,
+.list-heading h2 {
+    font-size: 22px;
+    margin: 0
+}
+
+.admin-form label {
+    display: grid;
+    gap: 8px;
+    margin: 0 0 15px;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.admin-form input,
+.admin-form textarea,
+.list-heading input {
+    width: 100%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 9px;
+    padding: 11px 12px;
+    outline: none;
+    font: inherit;
+    font-size: 13px
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus,
+.list-heading input:focus {
+    border-color: var(--purple)
+}
+
+.admin-form textarea {
+    resize: vertical;
+    line-height: 1.6
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.admin-submit {
+    width: 100%;
+    justify-content: center;
+    margin-top: 4px
+}
+
+.form-note {
+    line-height: 1.6;
+    margin: 14px 0 0
+}
+
+.admin-reset,
+.admin-edit,
+.admin-delete {
+    border: 1px solid var(--line);
+    background: var(--surface2);
+    color: var(--text);
+    padding: 8px 11px;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.list-heading input {
+    max-width: 230px
+}
+
+.admin-game-list {
+    display: grid
+}
+
+.admin-game-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line)
+}
+
+.admin-game-row:last-child {
+    border-bottom: 0
+}
+
+.admin-game-row>img {
+    width: 66px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 9px;
+    background: var(--surface2)
+}
+
+.admin-game-copy {
+    min-width: 0;
+    flex: 1
+}
+
+.admin-game-copy h3 {
+    font-size: 14px;
+    margin: 0 0 6px
+}
+
+.admin-game-copy p {
+    font-size: 11px;
+    color: var(--muted);
+    margin: 0
+}
+
+.admin-row-actions {
+    display: flex;
+    gap: 7px
+}
+
+.admin-delete {
+    color: #ff777f
+}
+
+.admin-edit:hover,
+.admin-delete:hover,
+.admin-reset:hover {
+    border-color: var(--purple)
+}
+
+.admin-empty,
+.admin-loading {
+    padding: 25px 0;
+    color: var(--muted);
+    font-size: 13px
+}
+
+.admin-pill {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    color: #a98cff;
+    font-weight: 800
+}
+
+.hidden {
+    display: none !important
+}
+
+.api-error {
+    padding: 30px;
+    color: var(--muted)
+}
+
+@media(max-width:850px) {
+    .admin-layout {
+        grid-template-columns: 1fr
+    }
+
+    .admin-heading {
+        align-items: start
+    }
+
+    .admin-total {
+        padding-top: 20px
+    }
+}
+
+@media(max-width:560px) {
+    .admin-main {
+        padding: 40px 16px 60px
+    }
+
+    .admin-heading {
+        display: block
+    }
+
+    .admin-total {
+        text-align: left
+    }
+
+    .admin-form,
+    .admin-list-panel {
+        padding: 17px
+    }
+
+    .list-heading {
+        align-items: stretch;
+        flex-direction: column
+    }
+
+    .list-heading input {
+        max-width: none
+    }
+
+    .admin-game-row {
+        flex-wrap: wrap
+    }
+
+    .admin-row-actions {
+        margin-left: auto
+    }
+
+    .form-row {
+        gap: 8px
+    }
+}

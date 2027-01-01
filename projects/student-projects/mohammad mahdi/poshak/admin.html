@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل مدیریت محصولات | LUMA</title>
+    <link rel="shortcut icon" href="Img/images (2).jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="admin-page">
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">LUMA<span>.</span></a>
+            <nav class="navigation"><a href="index.html">بازگشت به فروشگاه</a></nav>
+            <span class="admin-title">پنل مدیریت محصولات</span>
+            <button type="button" class="admin-logout" id="admin-logout">خروج</button>
+        </div>
+    </header>
+    <main class="admin-main">
+        <section class="admin-form-section">
+            <div class="admin-heading">
+                <span>PRODUCT MANAGEMENT</span>
+                <h1 id="form-title">افزودن محصول جدید</h1>
+            </div>
+            <form id="product-form" class="product-form">
+                <input type="hidden" id="product-id">
+                <label for="product-name">نام محصول</label>
+                <input id="product-name" type="text" required placeholder="مثلاً هودی مشکی">
+                <label for="product-price">قیمت (تومان)</label>
+                <input id="product-price" type="number" min="0" required placeholder="890000">
+                <label for="product-category">دسته‌بندی</label>
+                <input id="product-category" type="text" required placeholder="پوشاک مردانه">
+                <label for="product-image">آدرس URL تصویر</label>
+                <input id="product-image" type="url" required placeholder="https://.../image.jpg" autocomplete="url">
+                <label for="product-badge">برچسب (اختیاری)</label>
+                <input id="product-badge" type="text" placeholder="جدید">
+                <div class="admin-form-buttons">
+                    <button type="submit" class="admin-save" id="save-button">ثبت محصول</button>
+                    <button type="button" class="admin-cancel" id="cancel-button">لغو ویرایش</button>
+                </div>
+            </form>
+            <p id="admin-message" class="admin-message"></p>
+        </section>
+        <section class="admin-list-section">
+            <div class="admin-heading">
+                <span>YOUR INVENTORY</span>
+                <h2>لیست محصولات</h2>
+            </div>
+            <div id="admin-products" class="admin-products"></div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+        try {
+            const adminUser = JSON.parse(localStorage.getItem("adminUser") || "null");
+            if (!adminUser || typeof adminUser !== "object" || !adminUser.id) {
+                window.location.replace("login.html");
+            }
+        } catch (error) {
+            localStorage.removeItem("adminUser");
+            window.location.replace("login.html");
+        }
+    </script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
