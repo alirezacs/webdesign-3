@@ -1,0 +1,397 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Vazirmatn:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0a09;
+    color: #f1eae0;
+    font-family: "Montserrat", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #100e0c;
+    border-bottom: 1px solid #302720;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.logo span,
+.footer h2 span {
+    color: #b99a65;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #aaa;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #b99a65;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#language-btn {
+    background: transparent;
+    border: 1px solid #b99a65;
+    color: #b99a65;
+    padding: 9px 13px;
+    cursor: pointer;
+}
+
+.bag {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+/* HERO */
+
+.shop-hero {
+    min-height: 390px;
+    background:
+        linear-gradient(rgba(8, 6, 6, .55), rgba(8, 6, 6, .85)),
+        url("../../img/hero.jpg") center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content span {
+    color: #b99a65;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.hero-content h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(42px, 7vw, 75px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.hero-content h1 i {
+    color: #b99a65;
+}
+
+.hero-content p {
+    color: #ccc;
+    font-size: 13px;
+}
+
+
+/* SHOP */
+
+.shop-container {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: #b99a65;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 43px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+#product-count {
+    color: #888;
+    font-size: 11px;
+}
+
+
+/* FILTERS */
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filters input,
+.filters select {
+    background: #191512;
+    color: #eee5da;
+    border: 1px solid #39312a;
+    padding: 14px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.filters input {
+    flex: 1;
+    min-width: 100px;
+}
+
+.filters select {
+    cursor: pointer;
+}
+
+
+/* PRODUCTS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    min-width: 0;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #191512;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 18px 0;
+}
+
+.product-brand {
+    color: #b99a65;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.product-category {
+    color: #888;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.product-price {
+    color: #eee5da;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.add-button {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b99a65;
+    background: transparent;
+    color: #b99a65;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.add-button:hover {
+    background: #b99a65;
+    color: #0b0a09;
+}
+
+.empty-message {
+    display: none;
+    text-align: center;
+    padding: 60px;
+    color: #aaa;
+}
+
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid #302720;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.footer h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+}
+
+.footer p {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.footer small {
+    color: #666;
+    font-size: 9px;
+}
+
+
+/* RTL */
+
+body.rtl {
+    direction: rtl;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+body.rtl .navbar {
+    direction: rtl;
+}
+
+body.rtl .nav-links {
+    direction: rtl;
+}
+
+body.rtl .shop-hero {
+    direction: rtl;
+}
+
+body.rtl .hero-content span {
+    letter-spacing: 1px;
+}
+
+body.rtl .section-heading {
+    direction: rtl;
+}
+
+body.rtl .filters {
+    direction: rtl;
+}
+
+body.rtl .product-info {
+    text-align: right;
+}
+
+body.rtl .footer {
+    direction: rtl;
+}
+
+body.rtl .footer p {
+    letter-spacing: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-actions {
+        margin-left: auto;
+    }
+
+    body.rtl .nav-actions {
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    .shop-container {
+        padding: 55px 5%;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+}

@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VANTA | Shop</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="../../index.html" class="logo">
+            VANTA<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="../../index.html" data-en="Home" data-fa="خانه">Home</a>
+
+            <a href="index.html" class="active" data-en="Shop" data-fa="فروشگاه">Shop</a>
+
+            <a href="../../index.html#collections" data-en="Collections" data-fa="مجموعه‌ها">Collections</a>
+
+            <a href="../../index.html#brands" data-en="Brands" data-fa="برندها">Brands</a>
+
+            <a href="../../index.html#about" data-en="About" data-fa="درباره ما">About</a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <button id="language-btn">FA</button>
+
+            <a href="#" class="bag" id="bag-count">
+                BAG (0)
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="shop-hero">
+
+        <div class="hero-content">
+
+            <span data-en="THE WORLD OF FRAGRANCE"
+                  data-fa="دنیای عطر و رایحه">
+                THE WORLD OF FRAGRANCE
+            </span>
+
+            <h1 data-en="Discover Your Scent."
+                data-fa="رایحه خودت را کشف کن.">
+                Discover Your <i>Scent.</i>
+            </h1>
+
+            <p data-en="Find the fragrance that tells your story."
+               data-fa="عطری را پیدا کن که داستان تو را روایت می‌کند.">
+                Find the fragrance that tells your story.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP -->
+
+    <main class="shop-container">
+
+        <div class="section-heading">
+
+            <div>
+                <span data-en="VANTA COLLECTION"
+                      data-fa="مجموعه ونتا">
+                    VANTA COLLECTION
+                </span>
+
+                <h2 data-en="All Fragrances"
+                    data-fa="تمام عطرها">
+                    All Fragrances
+                </h2>
+            </div>
+
+            <p id="product-count">04 PRODUCTS</p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search fragrances..."
+                data-en-placeholder="Search fragrances..."
+                data-fa-placeholder="جست‌وجوی عطر..."
+            >
+
+            <select id="category-filter">
+
+                <option value="all" data-en="All Categories" data-fa="تمام دسته‌ها">All Categories</option>
+
+                <option value="Floral" data-en="Floral" data-fa="گلی">Floral</option>
+
+                <option value="Woody" data-en="Woody" data-fa="چوبی">Woody</option>
+
+                <option value="Oriental" data-en="Oriental" data-fa="شرقی">Oriental</option>
+
+                <option value="Fresh" data-en="Fresh" data-fa="خنک">Fresh</option>
+
+            </select>
+
+
+            <select id="sort-filter">
+
+                <option value="default" data-en="Sort By" data-fa="مرتب‌سازی">Sort By</option>
+
+                <option value="low" data-en="Price: Low to High" data-fa="قیمت: کم به زیاد">Price: Low to High</option>
+
+                <option value="high" data-en="Price: High to Low" data-fa="قیمت: زیاد به کم">Price: High to Low</option>
+
+                <option value="az" data-en="Name: A to Z" data-fa="نام: الف تا ی">Name: A to Z</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS -->
+
+        <div class="product-grid" id="product-container"></div>
+
+        <p class="empty-message" id="empty-message"
+           data-en="No fragrances found."
+           data-fa="عطری پیدا نشد.">
+            No fragrances found.
+        </p>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <h2>VANTA<span>.</span></h2>
+
+        <p data-en="SCENT IS A FORM OF IDENTITY."
+           data-fa="رایحه، شکلی از هویت است.">
+            SCENT IS A FORM OF IDENTITY.
+        </p>
+
+        <small>© 2027 VANTA. ALL RIGHTS RESERVED.</small>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
